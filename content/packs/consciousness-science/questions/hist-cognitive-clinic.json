@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["history", "sperling", "partial-report", "overflow"],
+      "concepts": ["cons-partial-report"],
       "prompt": "What did Sperling's (1960) partial-report experiments show?",
       "options": [
         {
@@ -49,6 +50,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["history", "signal-detection-theory"],
+      "concepts": ["cons-signal-detection"],
       "prompt": "What does signal detection theory separate?",
       "options": [
         {
@@ -89,6 +91,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "nagel", "subjectivity"],
+      "concepts": ["pom-subjectivity"],
       "prompt": "What does Nagel argue in 'What is it like to be a bat?' (1974)?",
       "options": [
         {
@@ -126,6 +129,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "arousal", "reticular-formation"],
+      "concepts": ["cons-arousal"],
       "prompt": "What did Moruzzi and Magoun (1949) find?",
       "options": [
         {
@@ -163,6 +167,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "split-brain", "unity"],
+      "concepts": ["cons-dissociation", "cons-unity"],
       "prompt": "What did Gazzaniga, Bogen and Sperry (1962) report after the cerebral commissures were cut?",
       "options": [
         {
@@ -200,6 +205,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "history", "vegetative-state", "blindsight"],
+      "concepts": ["cons-dissociation"],
       "prompt": "Which pairing of clinical finding and dissociation is correct?",
       "options": [
         {
@@ -241,6 +247,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["history", "libet", "readiness-potential", "volition"],
+      "concepts": ["cons-volition"],
       "prompt": "What did Libet et al. (1983) report about spontaneous, self-timed movements?",
       "options": [
         {

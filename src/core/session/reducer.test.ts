@@ -251,3 +251,41 @@ describe('placement sessions', () => {
     expect(s.phase).toBe('done');
   });
 });
+
+describe('one more like this (insertNext)', () => {
+  const extra = { questionId: 'q9', layout: [0, 1, 2, 3], mode: 'extra' as const };
+  const insert: SessionAction = { type: 'insertNext', item: extra };
+
+  it('puts the item right after the current one, from feedback only', () => {
+    const start = startSession('s', items, 0, opts);
+    expect(run(start, insert)).toBe(start);
+    const fb = run(start, mcq(2), { type: 'answer', correct: false, now: 10 }, insert);
+    expect(fb.items.map((i) => i.questionId)).toEqual(['q1', 'q9', 'q2']);
+    const next = run(fb, { type: 'continue', now: 20 });
+    expect(currentItem(next)).toEqual(extra);
+    expect(next.phase).toBe('question');
+  });
+
+  it('never adds a question the session already holds', () => {
+    const fb = run(
+      startSession('s', items, 0, opts),
+      mcq(2),
+      { type: 'answer', correct: false, now: 10 },
+      insert,
+    );
+    expect(run(fb, insert)).toBe(fb);
+    expect(run(fb, { type: 'insertNext', item: { ...extra, questionId: 'q2' } })).toBe(fb);
+  });
+
+  it('can extend the last question of a session', () => {
+    const last = run(
+      startSession('s', [items[0]!], 0, opts),
+      mcq(2),
+      { type: 'answer', correct: false, now: 10 },
+      insert,
+      { type: 'continue', now: 20 },
+    );
+    expect(last.phase).toBe('question');
+    expect(currentItem(last)?.questionId).toBe('q9');
+  });
+});

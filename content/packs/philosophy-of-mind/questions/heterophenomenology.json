@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["dennett", "heterophenomenology"],
+      "concepts": ["pom-heterophenomenology"],
       "prompt": "What is the core claim of Dennett's heterophenomenology?",
       "options": [
         {
@@ -48,6 +49,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "dennett", "multiple-drafts"],
+      "concepts": ["pom-heterophenomenology"],
       "prompt": "What does Dennett's multiple drafts model replace the Cartesian theatre with?",
       "options": [
         {
@@ -84,6 +86,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "heterophenomenology", "neurophenomenology"],
+      "concepts": ["pom-heterophenomenology", "pom-neurophenomenology"],
       "prompt": "When a subject's report is corrected, what is the corrected report on each view?",
       "options": [
         {
@@ -126,6 +129,7 @@
       "type": "attribution",
       "tier": "foundational",
       "tags": ["dennett", "method"],
+      "concepts": ["pom-heterophenomenology"],
       "prompt": "Who coined \"heterophenomenology\", the method of treating a subject's reports about experience as data to be explained rather than as infallible?",
       "thinker": "daniel-dennett",
       "options": ["david-chalmers", "thomas-nagel", "john-searle"],

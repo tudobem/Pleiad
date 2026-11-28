@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "biological-naturalism", "searle"],
+      "concepts": ["pom-biological-naturalism", "pom-functionalism"],
       "prompt": "How does Searle's biological naturalism differ from functionalism?",
       "options": [
         {
@@ -49,6 +50,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["biological-naturalism", "seth"],
+      "concepts": ["pom-biological-naturalism"],
       "prompt": "What distinguishes Seth's contemporary version of biological naturalism?",
       "options": [
         {
@@ -87,6 +89,7 @@
       "type": "attribution",
       "tier": "foundational",
       "tags": ["searle"],
+      "concepts": ["pom-biological-naturalism"],
       "prompt": "Who called his view \"biological naturalism\": consciousness is caused by brain processes and is a biological feature of the brain, as digestion is of the stomach?",
       "thinker": "john-searle",
       "options": ["daniel-dennett", "ned-block", "frank-jackson"],

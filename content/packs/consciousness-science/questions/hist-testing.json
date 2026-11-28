@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "iit", "tononi", "phi"],
+      "concepts": ["cons-integrated-information"],
       "prompt": "In Tononi's (2004) integrated information theory, what is $\\Phi$ meant to quantify?",
       "options": [
         {
@@ -45,6 +46,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["history", "covert-awareness", "vegetative-state", "fmri"],
+      "concepts": ["cons-covert-awareness"],
       "prompt": "What did Owen et al. (2006) report in a patient diagnosed as vegetative?",
       "options": [
         {
@@ -86,6 +88,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["history", "tms-eeg", "sleep", "pci"],
+      "concepts": ["cons-pci", "cons-arousal"],
       "prompt": "What did Massimini et al. (2005) find when stimulating cortex with TMS during NREM sleep?",
       "options": [
         {
@@ -127,6 +130,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["adversarial-collaboration", "methodology"],
+      "concepts": ["cons-adversarial-testing"],
       "prompt": "What defines an adversarial collaboration, in the sense of Mellers, Hertwig and Kahneman (2001)?",
       "options": [
         {
@@ -164,6 +168,11 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["cogitate", "iit", "global-workspace", "adversarial-collaboration"],
+      "concepts": [
+        "cons-adversarial-testing",
+        "cons-integrated-information",
+        "cons-global-workspace"
+      ],
       "prompt": "In the COGITATE adversarial test (Cogitate Consortium, 2025), which result challenged integrated information theory specifically?",
       "options": [
         {
@@ -206,6 +215,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["iit", "pseudoscience-letter", "falsifiability"],
+      "concepts": ["cons-integrated-information"],
       "prompt": "What was the central charge of the 2023 open letter calling integrated information theory 'pseudoscience', restated in the 2025 *Nature Neuroscience* comment?",
       "options": [
         {
@@ -248,6 +258,7 @@
       "type": "order",
       "tier": "foundational",
       "tags": ["history", "timeline"],
+      "concepts": ["cons-ncc"],
       "prompt": "Put these turning points in the study of consciousness in chronological order, earliest first.",
       "items": [
         "Wundt founds his Leipzig laboratory",

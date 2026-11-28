@@ -12,6 +12,32 @@ export const WEAK_ACCURACY = 0.7;
 /** ...over at least this many recent answers. */
 export const WEAK_MIN_ANSWERS = 3;
 
+/** Recent accuracy below WEAK_ACCURACY over at least WEAK_MIN_ANSWERS answers. */
+export function isWeak(accuracy: Accuracy): boolean {
+  return accuracy.answered >= WEAK_MIN_ANSWERS && (accuracy.share ?? 1) < WEAK_ACCURACY;
+}
+
+/** Mastery, coverage and recent accuracy over a set of verified question IDs. */
+export function masteryStat(
+  ids: readonly string[],
+  cards: ReadonlyMap<string, CardState>,
+  scheduler: Scheduler,
+  now: number,
+  recent: ReturnType<typeof recentByCard>,
+): MasteryStat {
+  const m = masteryOf(ids, cards, scheduler, now);
+  let answered = 0;
+  let right = 0;
+  for (const id of ids) {
+    const r = recent.get(id);
+    if (r) {
+      answered += r.answered;
+      right += r.right;
+    }
+  }
+  return { ...m, coverage: coverageOf(m), accuracy: accuracyFrom(answered, right) };
+}
+
 export interface MasteryStat extends Mastery {
   readonly coverage: number;
   /** Share of answers right in the last 30 days (the Stats headline). */
@@ -56,19 +82,8 @@ export interface StatsInput {
 export function buildStats(input: StatsInput): Stats {
   const { index, cards, scheduler, now, events } = input;
   const recent = recentByCard(events, now);
-  const stat = (ids: readonly string[]): MasteryStat => {
-    const m = masteryOf(ids, cards, scheduler, now);
-    let answered = 0;
-    let right = 0;
-    for (const id of ids) {
-      const r = recent.get(id);
-      if (r) {
-        answered += r.answered;
-        right += r.right;
-      }
-    }
-    return { ...m, coverage: coverageOf(m), accuracy: accuracyFrom(answered, right) };
-  };
+  const stat = (ids: readonly string[]): MasteryStat =>
+    masteryStat(ids, cards, scheduler, now, recent);
 
   const subjects: SubjectStat[] = [];
   const topics: TopicStat[] = [];
@@ -90,7 +105,7 @@ export function buildStats(input: StatsInput): Stats {
         subjectId: subject.id,
         subjectLabel: subject.label,
         ...(branch ? { branchId: branch.id } : {}),
-        weak: s.accuracy.answered >= WEAK_MIN_ANSWERS && (s.accuracy.share ?? 1) < WEAK_ACCURACY,
+        weak: isWeak(s.accuracy),
       });
       return;
     }

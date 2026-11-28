@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["nisbett-wilson", "confabulation"],
+      "concepts": ["pom-introspective-reliability"],
       "prompt": "What did Nisbett and Wilson (1977) conclude about people's reports of why they acted?",
       "options": [
         {
@@ -46,6 +47,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["choice-blindness", "johansson"],
+      "concepts": ["pom-introspective-reliability"],
       "prompt": "What happened in the choice blindness experiment of Johansson et al. (2005)?",
       "options": [
         {
@@ -83,6 +85,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "choice-blindness", "micro-phenomenology"],
+      "concepts": ["pom-introspective-reliability", "pom-first-person-methods"],
       "prompt": "What did Petitmengin et al. (2013) find when they repeated the choice blindness procedure with guided interviews?",
       "options": [
         {
@@ -125,6 +128,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["schwitzgebel", "introspection"],
+      "concepts": ["pom-introspective-reliability"],
       "prompt": "What does Schwitzgebel (2008) argue about introspection?",
       "options": [
         {
@@ -162,6 +166,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["meditation", "introspective-accuracy"],
+      "concepts": ["pom-trained-introspection"],
       "prompt": "What did Fox et al. (2012) find about meditators' introspection?",
       "options": [
         {
@@ -199,6 +204,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["metacognition", "training"],
+      "concepts": ["pom-trained-introspection"],
       "prompt": "What did Carpenter et al. (2019) show about metacognitive training?",
       "options": [
         {
@@ -236,6 +242,7 @@
       "type": "match",
       "tier": "advanced",
       "tags": ["introspection", "studies"],
+      "concepts": ["pom-introspective-reliability"],
       "prompt": "Match each study to its finding.",
       "pairs": [
         {
@@ -293,6 +300,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "meditation", "focused-attention", "open-monitoring"],
+      "concepts": ["pom-trained-introspection"],
       "prompt": "How do Lutz, Dunne and Davidson (2007) distinguish focused-attention from open-monitoring meditation?",
       "options": [
         {

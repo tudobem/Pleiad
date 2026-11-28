@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["mysterianism", "mcginn"],
+      "concepts": ["pom-mysterianism"],
       "prompt": "What does McGinn's mysterianism (1989) claim?",
       "options": [
         {
@@ -45,6 +46,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "idealism", "neutral-monism"],
+      "concepts": ["pom-idealism-neutral-monism"],
       "prompt": "How does neutral monism differ from idealism?",
       "options": [
         {

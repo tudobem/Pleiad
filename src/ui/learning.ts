@@ -1,3 +1,4 @@
+import { relatedQuestions } from '../core/concepts/concepts.ts';
 import type { ContentIndex } from '../core/content/contentIndex.ts';
 import type { Question, Tier } from '../core/content/types.ts';
 import { fsrsScheduler } from '../core/scheduler/fsrsScheduler.ts';
@@ -413,6 +414,32 @@ export function startDrillSession(
   ids: readonly string[],
 ): Promise<SessionState> {
   return startDrillItems(services, data, () => drillItems(ids, drillInput(services, data)));
+}
+
+/**
+ * Related questions to suggest after an answer (SPEC 10.2): never one the
+ * session already holds, so nothing coming up later is given away.
+ */
+export function relatedFor(
+  data: LearningData,
+  session: SessionState,
+  question: Question,
+  limit = 3,
+): Question[] {
+  const exclude = new Set(session.items.map((i) => i.questionId));
+  return relatedQuestions(question, data.questions, { exclude, limit });
+}
+
+/**
+ * The item for "One more like this": the given related question, due today
+ * as a scheduled review, otherwise extra practice (no FSRS change; the M11 rule).
+ */
+export function oneMoreItem(
+  services: Services,
+  data: LearningData,
+  questionId: string,
+): SessionItem | undefined {
+  return drillItems([questionId], drillInput(services, data))[0];
 }
 
 const ONBOARDED_KEY = 'onboarded';

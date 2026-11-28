@@ -22,6 +22,8 @@ import {
   setPacksActive,
   loadOnboarded,
   nextPlacementItem,
+  oneMoreItem,
+  relatedFor,
   savePlacement,
   setOnboarded,
   startDrill,
@@ -319,6 +321,50 @@ describe('startDrillSession', () => {
     ]);
     expect(logged[0]?.schedulerStateAfter).not.toBeNull();
     expect(logged[1]?.schedulerStateAfter).toBeNull();
+  });
+});
+
+describe('Related and one more like this', () => {
+  const v = { status: 'verified' as const, verified_on: '2026-02-01' };
+  const q = mcq({ id: 'q-1', concepts: ['c'], ...v });
+  const sibling = mcq({ id: 'q-2', concepts: ['c'], ...v });
+  const inSession = mcq({ id: 'q-3', concepts: ['c'], ...v });
+
+  it('suggests related questions the session does not hold, and adds one as extra practice', async () => {
+    const { storage, services } = setup();
+    const questions = new Map([q, sibling, inSession].map((x) => [x.id, x]));
+    const data = await loadLearningData(services, questions);
+    let session = startSession(
+      's',
+      [
+        { questionId: q.id, layout: [0, 1, 2, 3] },
+        { questionId: inSession.id, layout: [0, 1, 2, 3] },
+      ],
+      NOW,
+      { mode: 'scheduled', day: learningDay(NOW, 0) },
+    );
+    session = sessionReducer(session, { type: 'respond', response: { type: 'mcq', choice: 1 } });
+    session = sessionReducer(session, { type: 'answer', correct: false, now: NOW });
+    expect(relatedFor(data, session, q).map((x) => x.id)).toEqual([sibling.id]);
+
+    const item = oneMoreItem(services, data, sibling.id);
+    expect(item).toMatchObject({ questionId: sibling.id, mode: 'extra' });
+    if (!item) return;
+    session = sessionReducer(session, { type: 'insertNext', item });
+    await commitPending(services, data, session);
+    session = sessionReducer(session, { type: 'continue', now: NOW });
+    session = sessionReducer(session, { type: 'respond', response: { type: 'mcq', choice: 0 } });
+    session = sessionReducer(session, { type: 'answer', correct: true, now: NOW });
+    await commitPending(services, data, session);
+
+    const log = await storage.listReviews();
+    expect(log.map((e) => [e.cardId, e.mode])).toEqual([
+      [q.id, 'scheduled'],
+      [sibling.id, 'extra'],
+    ]);
+    // Extra practice never changes FSRS: the related card is not started.
+    expect(log[1]?.schedulerStateAfter).toBeNull();
+    expect(data.cards.get(sibling.id)?.scheduler ?? null).toBeNull();
   });
 });
 

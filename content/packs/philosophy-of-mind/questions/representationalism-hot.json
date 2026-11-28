@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["representationalism", "transparency", "harman"],
+      "concepts": ["pom-representationalism"],
       "prompt": "What is the 'transparency of experience', as Harman (1990) describes it?",
       "options": [
         {
@@ -48,6 +49,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "higher-order-thought", "higher-order-perception"],
+      "concepts": ["pom-higher-order"],
       "prompt": "Which pairing of higher-order theory and proponent is correct?",
       "options": [
         {
@@ -90,6 +92,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["higher-order-thought", "misrepresentation", "block"],
+      "concepts": ["pom-higher-order"],
       "prompt": "What is the misrepresentation objection to higher-order theories?",
       "options": [
         {

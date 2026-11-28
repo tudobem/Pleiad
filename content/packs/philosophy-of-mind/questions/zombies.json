@@ -138,6 +138,7 @@
       "type": "recall",
       "tier": "foundational",
       "tags": ["zombies", "chalmers"],
+      "concepts": ["pom-conceivability"],
       "prompt": "What is a philosophical zombie?",
       "answer_text": "A being physically and functionally identical to a conscious human, atom for atom, but with no experience at all.",
       "explanation": "A zombie behaves exactly as you do, including talking about its experiences, yet there is nothing it is like to be it. Chalmers argues that if such a being is conceivable, consciousness is not fixed by the physical facts.",
@@ -157,6 +158,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["zombies", "type-b", "conceivability"],
+      "concepts": ["pom-conceivability", "pom-physicalism-types"],
       "prompt": "The zombie argument runs: (1) a zombie world is conceivable; (2) if conceivable, it is metaphysically possible; (3) if possible, consciousness is not fixed by the physical; (4) so physicalism is false. Which step do Type-B physicalists deny?",
       "options": [
         {
@@ -196,6 +198,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["inverted-spectrum", "functionalism", "locke"],
+      "concepts": ["pom-inverted-spectrum", "pom-functionalism"],
       "prompt": "Why is the inverted spectrum taken to threaten functionalism?",
       "options": [
         {
@@ -236,6 +239,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["zombies", "philpapers-survey"],
+      "concepts": ["pom-conceivability"],
       "prompt": "In the 2020 PhilPapers Survey, which view of zombies was most common among philosophers?",
       "options": [
         {
@@ -273,6 +277,7 @@
       "type": "order",
       "tier": "expert",
       "tags": ["zombies", "argument-structure"],
+      "concepts": ["pom-conceivability"],
       "prompt": "Put the steps of the zombie argument against physicalism in order.",
       "items": [
         "A world physically identical to ours but without consciousness is conceivable",

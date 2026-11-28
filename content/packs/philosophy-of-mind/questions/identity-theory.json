@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["behaviourism", "ryle", "putnam"],
+      "concepts": ["pom-behaviourism"],
       "prompt": "What problem undermined philosophical behaviourism as an account of mental states?",
       "options": [
         {
@@ -47,6 +48,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["identity-theory", "place", "smart"],
+      "concepts": ["pom-identity-theory"],
       "prompt": "What does type identity theory (Place 1956; Smart 1959) claim?",
       "options": [
         {
@@ -88,6 +90,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "multiple-realisability", "putnam", "functionalism"],
+      "concepts": ["pom-multiple-realisability", "pom-identity-theory"],
       "prompt": "What is Putnam's multiple realisability argument against type identity theory?",
       "options": [
         {
@@ -125,6 +128,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["identity-theory", "kripke", "modal-argument"],
+      "concepts": ["pom-identity-theory", "pom-conceivability"],
       "prompt": "What is the core of Kripke's (1980) modal argument against mind-brain identity?",
       "options": [
         {

@@ -68,6 +68,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["chinese-room", "searle"],
+      "concepts": ["pom-chinese-room"],
       "prompt": "What does Searle's Chinese room (1980) argue?",
       "options": [
         {
@@ -105,6 +106,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["chinese-room", "systems-reply"],
+      "concepts": ["pom-chinese-room"],
       "prompt": "What does the 'systems reply' to the Chinese room claim?",
       "options": [
         {
@@ -145,6 +147,7 @@
       "mode": "hotspot",
       "tier": "foundational",
       "tags": ["searle", "ai"],
+      "concepts": ["pom-chinese-room"],
       "prompt": "In Searle's Chinese room, tap the part that plays the role of the computer program.",
       "media": [
         {

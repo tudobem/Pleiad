@@ -214,6 +214,7 @@
       "mode": "hotspot",
       "tier": "foundational",
       "tags": ["gwt", "baars"],
+      "concepts": ["cons-global-workspace"],
       "prompt": "In this schematic of global workspace theory, tap the part where, according to the theory, content becomes conscious.",
       "media": [
         {
@@ -272,6 +273,7 @@
       "type": "attribution",
       "tier": "foundational",
       "tags": ["gwt", "history"],
+      "concepts": ["cons-global-workspace"],
       "prompt": "Who first proposed global workspace theory, in which consciousness is information broadcast widely across the brain?",
       "thinker": "bernard-baars",
       "options": ["giulio-tononi", "victor-lamme", "david-rosenthal"],

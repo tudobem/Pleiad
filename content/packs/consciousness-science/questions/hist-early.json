@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "descartes", "substance-dualism"],
+      "concepts": ["cons-substance-dualism"],
       "prompt": "In the *Meditations* (1641), what does Descartes hold about mind and body?",
       "options": [
         {
@@ -45,6 +46,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "history", "aristotle", "descartes"],
+      "concepts": ["cons-substance-dualism"],
       "prompt": "In *De Anima*, how does Aristotle characterise the soul?",
       "options": [
         {
@@ -82,6 +84,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "descartes", "elisabeth-of-bohemia", "interaction-problem"],
+      "concepts": ["cons-interaction-problem", "cons-substance-dualism"],
       "prompt": "What objection did Princess Elisabeth of Bohemia put to Descartes in 1643?",
       "options": [
         {
@@ -118,6 +121,7 @@
       "type": "recall",
       "tier": "foundational",
       "tags": ["history", "leibniz", "explanatory-gap"],
+      "concepts": ["pom-explanatory-gap"],
       "prompt": "What is Leibniz's mill argument (*Monadology* §17) meant to show?",
       "answer_text": "That if you walked inside a brain enlarged to the size of a mill, you would see only parts pushing on parts and never a perception, so perception cannot be explained mechanically.",
       "explanation": "Leibniz concluded that perception must be sought in simple substances rather than in mechanism. The passage is widely read as an early statement of what is now called the explanatory gap.",
@@ -141,6 +145,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "history", "kant", "hume", "unity"],
+      "concepts": ["cons-unity"],
       "prompt": "Against Hume's bundle view of the self, what did Kant argue in the *Critique of Pure Reason* (1781)?",
       "options": [
         {
@@ -180,6 +185,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["history", "locke", "personal-identity"],
+      "concepts": ["cons-personal-identity"],
       "prompt": "According to Locke's *Essay Concerning Human Understanding*, what makes you the same person as your past self?",
       "options": [
         {
@@ -216,6 +222,7 @@
       "type": "match",
       "tier": "foundational",
       "tags": ["history", "people"],
+      "concepts": ["cons-substance-dualism"],
       "prompt": "Match each thinker to the idea most associated with them.",
       "pairs": [
         {

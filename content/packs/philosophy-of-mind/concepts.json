@@ -1,0 +1,388 @@
+{
+  "$schema": "../../../schema/concepts.schema.json",
+  "nodes": [
+    {
+      "id": "pom-access-phenomenal",
+      "label": "Access and phenomenal consciousness",
+      "summary": "Block's distinction between information available for reasoning and report (access) and what it is like to have an experience (phenomenal).",
+      "topic": "access-phenomenal"
+    },
+    {
+      "id": "pom-kinds-of-consciousness",
+      "label": "Kinds of consciousness",
+      "summary": "Distinctions between a creature being conscious, a mental state being conscious, and being conscious of something.",
+      "topic": "access-phenomenal"
+    },
+    {
+      "id": "pom-qualia",
+      "label": "Qualia",
+      "summary": "The felt, qualitative character of experiences, such as the way red looks.",
+      "topic": "access-phenomenal"
+    },
+    {
+      "id": "pom-subjectivity",
+      "label": "The subjective point of view",
+      "summary": "Nagel's claim that there is something it is like to be a conscious creature, a fact tied to a point of view that objective description seems to leave out.",
+      "topic": "hard-problem"
+    },
+    {
+      "id": "pom-explanatory-gap",
+      "label": "Explanatory gap",
+      "summary": "Levine's point that physical explanations seem to leave open why a process feels the way it does.",
+      "topic": "hard-problem"
+    },
+    {
+      "id": "pom-hard-problem",
+      "label": "The hard problem",
+      "summary": "Chalmers's question of why physical processing is accompanied by experience at all, as opposed to the easy problems of explaining functions.",
+      "topic": "hard-problem"
+    },
+    {
+      "id": "pom-knowledge-argument",
+      "label": "Knowledge argument",
+      "summary": "Jackson's case of Mary, who knows all the physical facts about colour yet seems to learn something new on first seeing red.",
+      "topic": "knowledge-argument"
+    },
+    {
+      "id": "pom-conceivability",
+      "label": "Conceivability arguments",
+      "summary": "Arguments, such as the zombie argument, from the conceivability of a physical duplicate without experience to the falsity of physicalism.",
+      "topic": "zombies"
+    },
+    {
+      "id": "pom-inverted-spectrum",
+      "label": "Inverted spectrum",
+      "summary": "The hypothesis that two people could be functionally alike while their colour experiences are swapped.",
+      "topic": "zombies"
+    },
+    {
+      "id": "pom-physicalism-types",
+      "label": "Type-A and Type-B physicalism",
+      "summary": "Chalmers's labels for physicalists who deny any deep epistemic gap (Type-A) and those who accept one but deny a gap in reality (Type-B).",
+      "topic": "type-a-b"
+    },
+    {
+      "id": "pom-phenomenal-concepts",
+      "label": "Phenomenal concepts",
+      "summary": "The physicalist strategy of explaining the explanatory gap by special first-person concepts of experience rather than by non-physical facts.",
+      "topic": "type-a-b"
+    },
+    {
+      "id": "pom-meta-problem",
+      "label": "The meta-problem",
+      "summary": "The problem of explaining why we think and say there is a hard problem, which realists and illusionists can both take up.",
+      "topic": "meta-problem"
+    },
+    {
+      "id": "pom-behaviourism",
+      "label": "Philosophical behaviourism",
+      "summary": "The view that mental states are dispositions to behave in certain ways.",
+      "topic": "identity-theory"
+    },
+    {
+      "id": "pom-identity-theory",
+      "label": "Mind-brain identity",
+      "summary": "The claim that types of mental state are identical to types of brain state.",
+      "topic": "identity-theory"
+    },
+    {
+      "id": "pom-multiple-realisability",
+      "label": "Multiple realisability",
+      "summary": "Putnam's point that the same mental state could be realised in very different physical systems.",
+      "topic": "identity-theory"
+    },
+    {
+      "id": "pom-functionalism",
+      "label": "Functionalism",
+      "summary": "The view that mental states are defined by their causal roles: their relations to inputs, outputs and other mental states.",
+      "topic": "functionalism"
+    },
+    {
+      "id": "pom-chinese-room",
+      "label": "Chinese room",
+      "summary": "Searle's thought experiment meant to show that running a program is not enough for understanding.",
+      "topic": "chinese-room"
+    },
+    {
+      "id": "pom-biological-naturalism",
+      "label": "Biological naturalism",
+      "summary": "The view that consciousness is caused by and realised in specific biological processes, so that the right function alone may not be enough.",
+      "topic": "biological-naturalism"
+    },
+    {
+      "id": "pom-representationalism",
+      "label": "Representationalism",
+      "summary": "The view that what an experience is like is fixed by what it represents; the apparent transparency of experience is a main motivation.",
+      "topic": "representationalism-hot"
+    },
+    {
+      "id": "pom-higher-order",
+      "label": "Higher-order theories",
+      "summary": "Theories on which a state is conscious when one is suitably aware of being in it, through a higher-order thought or perception.",
+      "topic": "representationalism-hot"
+    },
+    {
+      "id": "pom-illusionism",
+      "label": "Illusionism",
+      "summary": "The view, defended by Frankish and Dennett, that phenomenal consciousness is an introspective illusion, so the task is to explain why it seems real.",
+      "topic": "illusionism"
+    },
+    {
+      "id": "pom-property-dualism",
+      "label": "Property dualism",
+      "summary": "The view that one kind of substance has both physical properties and irreducibly mental ones.",
+      "topic": "dualism"
+    },
+    {
+      "id": "pom-mental-causation",
+      "label": "Mental causation",
+      "summary": "The worry that if the physical world is causally closed, non-physical mental properties cannot cause anything, which pushes towards epiphenomenalism.",
+      "topic": "dualism"
+    },
+    {
+      "id": "pom-panpsychism",
+      "label": "Panpsychism and Russellian monism",
+      "summary": "Views on which experience, or something like it, is a basic feature of matter, perhaps the intrinsic nature behind physical structure.",
+      "topic": "panpsychism"
+    },
+    {
+      "id": "pom-combination-problem",
+      "label": "Combination problem",
+      "summary": "The challenge for panpsychism of explaining how tiny subjects or experiences could combine into a unified mind like ours.",
+      "topic": "panpsychism"
+    },
+    {
+      "id": "pom-mysterianism",
+      "label": "Mysterianism",
+      "summary": "McGinn's view that there is a natural link between mind and brain but that humans may be unable to grasp it.",
+      "topic": "mysterianism"
+    },
+    {
+      "id": "pom-idealism-neutral-monism",
+      "label": "Idealism and neutral monism",
+      "summary": "Idealism takes reality to be mental; neutral monism takes it to be neither mental nor physical, with both built from one underlying kind.",
+      "topic": "mysterianism"
+    },
+    {
+      "id": "pom-intentionality",
+      "label": "Intentionality",
+      "summary": "The directedness of mental states at objects, which Brentano proposed as the mark of the mental.",
+      "topic": "phenomenology-method"
+    },
+    {
+      "id": "pom-phenomenological-method",
+      "label": "Phenomenological method",
+      "summary": "Husserl's disciplined description of experience as it is lived, using tools such as bracketing (the epoche) and imaginative variation.",
+      "topic": "phenomenology-method"
+    },
+    {
+      "id": "pom-time-consciousness",
+      "label": "Time-consciousness",
+      "summary": "Husserl's analysis of the experienced present as including the just-past (retention) and the about-to-come (protention).",
+      "topic": "phenomenology-method"
+    },
+    {
+      "id": "pom-embodiment",
+      "label": "Embodiment",
+      "summary": "The idea, developed by Merleau-Ponty and later Gallagher, that experience and action are shaped by the lived body and its skills.",
+      "topic": "phenomenology-method"
+    },
+    {
+      "id": "pom-neurophenomenology",
+      "label": "Neurophenomenology",
+      "summary": "Varela's programme of using disciplined first-person reports to guide and constrain neuroscientific analysis.",
+      "topic": "phenomenology-method"
+    },
+    {
+      "id": "pom-first-person-methods",
+      "label": "First-person interview and sampling methods",
+      "summary": "Methods such as the micro-phenomenological interview and Descriptive Experience Sampling for gathering careful reports of experience.",
+      "topic": "phenomenology-method"
+    },
+    {
+      "id": "pom-heterophenomenology",
+      "label": "Heterophenomenology",
+      "summary": "Dennett's method of treating a subject's reports as data about how things seem to them, without assuming the reports are true.",
+      "topic": "heterophenomenology"
+    },
+    {
+      "id": "pom-introspective-reliability",
+      "label": "Reliability of introspection",
+      "summary": "Whether people can accurately report their own experiences and the reasons for their actions; studies such as choice blindness suggest limits.",
+      "topic": "introspection-reliability"
+    },
+    {
+      "id": "pom-trained-introspection",
+      "label": "Trained introspection",
+      "summary": "Whether practice, such as meditation or metacognitive training, can make reports about one's own mind more accurate.",
+      "topic": "introspection-reliability"
+    }
+  ],
+  "edges": [
+    {
+      "from": "pom-kinds-of-consciousness",
+      "to": "pom-access-phenomenal",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-qualia",
+      "to": "pom-access-phenomenal",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-qualia",
+      "to": "pom-explanatory-gap",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-subjectivity",
+      "to": "pom-explanatory-gap",
+      "relation": "related"
+    },
+    {
+      "from": "pom-explanatory-gap",
+      "to": "pom-hard-problem",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-hard-problem",
+      "to": "pom-knowledge-argument",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-hard-problem",
+      "to": "pom-conceivability",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-hard-problem",
+      "to": "pom-meta-problem",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-knowledge-argument",
+      "to": "pom-phenomenal-concepts",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-conceivability",
+      "to": "pom-physicalism-types",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-phenomenal-concepts",
+      "to": "pom-physicalism-types",
+      "relation": "part_of"
+    },
+    {
+      "from": "pom-inverted-spectrum",
+      "to": "pom-functionalism",
+      "relation": "related"
+    },
+    {
+      "from": "pom-behaviourism",
+      "to": "pom-identity-theory",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-identity-theory",
+      "to": "pom-multiple-realisability",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-multiple-realisability",
+      "to": "pom-functionalism",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-functionalism",
+      "to": "pom-chinese-room",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-functionalism",
+      "to": "pom-biological-naturalism",
+      "relation": "contrasts_with"
+    },
+    {
+      "from": "pom-chinese-room",
+      "to": "pom-biological-naturalism",
+      "relation": "related"
+    },
+    {
+      "from": "pom-representationalism",
+      "to": "pom-higher-order",
+      "relation": "contrasts_with"
+    },
+    {
+      "from": "pom-meta-problem",
+      "to": "pom-illusionism",
+      "relation": "related"
+    },
+    {
+      "from": "pom-illusionism",
+      "to": "pom-hard-problem",
+      "relation": "contrasts_with"
+    },
+    {
+      "from": "pom-property-dualism",
+      "to": "pom-mental-causation",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-panpsychism",
+      "to": "pom-combination-problem",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-panpsychism",
+      "to": "pom-idealism-neutral-monism",
+      "relation": "related"
+    },
+    {
+      "from": "pom-mysterianism",
+      "to": "pom-hard-problem",
+      "relation": "related"
+    },
+    {
+      "from": "pom-intentionality",
+      "to": "pom-phenomenological-method",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-time-consciousness",
+      "to": "pom-phenomenological-method",
+      "relation": "part_of"
+    },
+    {
+      "from": "pom-phenomenological-method",
+      "to": "pom-neurophenomenology",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "pom-embodiment",
+      "to": "pom-phenomenological-method",
+      "relation": "related"
+    },
+    {
+      "from": "pom-neurophenomenology",
+      "to": "pom-heterophenomenology",
+      "relation": "contrasts_with"
+    },
+    {
+      "from": "pom-first-person-methods",
+      "to": "pom-introspective-reliability",
+      "relation": "related"
+    },
+    {
+      "from": "pom-heterophenomenology",
+      "to": "pom-introspective-reliability",
+      "relation": "related"
+    },
+    {
+      "from": "pom-trained-introspection",
+      "to": "pom-introspective-reliability",
+      "relation": "related"
+    }
+  ]
+}

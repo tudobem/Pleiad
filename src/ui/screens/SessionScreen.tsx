@@ -14,6 +14,7 @@ import { AnswerArea } from '../components/answers/AnswerArea.tsx';
 import { ConfidenceChips } from '../components/answers/ConfidenceChips.tsx';
 import { ProgressBar } from '../components/ProgressBar.tsx';
 import { FeedbackTools } from '../components/FeedbackTools.tsx';
+import { RelatedCard } from '../components/RelatedCard.tsx';
 import { savePlacement, type LearningData } from '../learning.ts';
 import { PLACEMENT_LENGTH } from '../../core/session/placement.ts';
 import type { Tier } from '../../core/content/types.ts';
@@ -241,6 +242,15 @@ function Session({ initial, data }: { initial: SessionState; data: LearningData 
             {pending.confidence === 'certain' && !pending.correct ? (
               <ConfidentErrorCard question={question} questions={data.questions} />
             ) : null}
+            <RelatedCard
+              key={question.id}
+              question={question}
+              // A recall card is rated on Continue, so it never counts as a miss here.
+              correct={recall || pending.correct}
+              session={session.state}
+              data={data}
+              onInsert={session.insertNext}
+            />
             <FeedbackTools questionId={question.id} />
           </>
         ) : (

@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["brentano", "intentionality"],
+      "concepts": ["pom-intentionality"],
       "prompt": "What did Brentano (1874) propose as the mark that distinguishes mental from physical phenomena?",
       "options": [
         {
@@ -44,6 +45,7 @@
       "type": "short",
       "tier": "foundational",
       "tags": ["husserl", "epoche"],
+      "concepts": ["pom-phenomenological-method"],
       "prompt": "What is Husserl's term for bracketing the natural attitude's assumption that the world exists as it appears?",
       "answers": ["epoché", "epokhe"],
       "explanation": "From the Greek for 'suspension'. The epoché does not deny that the world exists; it sets the question aside so that attention can turn to how things appear.",
@@ -63,6 +65,7 @@
       "type": "cloze",
       "tier": "advanced",
       "tags": ["husserl", "time-consciousness"],
+      "concepts": ["pom-time-consciousness"],
       "prompt": "Complete Husserl's analysis of the experienced present.",
       "text": "When hearing a melody, each present moment contains a {{primal impression}} of the note now sounding, a {{retention}} of the just-past notes, and a {{protention}} of what is about to come.",
       "bank": ["recollection", "apperception", "reflection"],
@@ -86,6 +89,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "husserl", "retention"],
+      "concepts": ["pom-time-consciousness"],
       "prompt": "On Husserl's account, how does retention differ from recollection?",
       "options": [
         {
@@ -122,6 +126,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["husserl", "eidetic-reduction"],
+      "concepts": ["pom-phenomenological-method"],
       "prompt": "What is imaginative variation (the eidetic reduction) meant to reveal?",
       "options": [
         {
@@ -158,6 +163,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["merleau-ponty", "motor-intentionality"],
+      "concepts": ["pom-embodiment"],
       "prompt": "What did Merleau-Ponty take the case of Schneider, Gelb and Goldstein's patient, to show?",
       "options": [
         {
@@ -194,6 +200,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["contrast", "gallagher", "body-schema"],
+      "concepts": ["pom-embodiment"],
       "prompt": "How does Gallagher (2005) distinguish the body schema from the body image?",
       "options": [
         {
@@ -233,6 +240,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["varela", "neurophenomenology"],
+      "concepts": ["pom-neurophenomenology"],
       "prompt": "What is the core methodological idea of Varela's neurophenomenology (1996)?",
       "options": [
         {
@@ -272,6 +280,7 @@
       "type": "order",
       "tier": "advanced",
       "tags": ["neurophenomenology", "lutz"],
+      "concepts": ["pom-neurophenomenology"],
       "prompt": "Put the steps of the Lutz et al. (2002) neurophenomenology study in order.",
       "items": [
         "Participants give trained first-person reports of their readiness on each trial",
@@ -297,6 +306,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["neurophenomenology", "lutz"],
+      "concepts": ["pom-neurophenomenology"],
       "prompt": "What did Lutz et al. (2002) show with a random-dot stereogram task?",
       "options": [
         {
@@ -334,6 +344,7 @@
       "type": "recall",
       "tier": "expert",
       "tags": ["neurophenomenology", "lutz", "thompson"],
+      "concepts": ["pom-neurophenomenology"],
       "prompt": "What three obstacles do Lutz and Thompson (2003) say any neurophenomenological method must face?",
       "answer_text": "Reports can be biased or inaccurate; reporting can change the experience (reactivity); and the explanatory gap between first- and third-person data remains.",
       "explanation": "Neurophenomenology bets that better first-person method mitigates the first two and that reciprocal constraint makes progress on the third without dissolving it.",
@@ -353,6 +364,7 @@
       "type": "match",
       "tier": "advanced",
       "tags": ["people", "first-person-methods"],
+      "concepts": ["pom-first-person-methods", "pom-phenomenological-method"],
       "prompt": "Match each method or concept to the person most associated with it.",
       "pairs": [
         {
@@ -413,6 +425,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "micro-phenomenology", "experience-sampling"],
+      "concepts": ["pom-first-person-methods"],
       "prompt": "How does Descriptive Experience Sampling differ from the micro-phenomenological interview?",
       "options": [
         {
@@ -453,6 +466,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["experience-sampling", "unsymbolised-thinking"],
+      "concepts": ["pom-first-person-methods"],
       "prompt": "In Heavey and Hurlburt's (2008) sampling study, what is 'unsymbolised thinking'?",
       "options": [
         {

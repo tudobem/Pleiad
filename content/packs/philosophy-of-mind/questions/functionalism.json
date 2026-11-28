@@ -113,6 +113,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "functionalism", "putnam"],
+      "concepts": ["pom-functionalism"],
       "prompt": "How does functionalism define mental states?",
       "options": [
         {
@@ -150,6 +151,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["functionalism", "philpapers-survey"],
+      "concepts": ["pom-functionalism"],
       "prompt": "In the 2020 PhilPapers Survey question on consciousness, which single view drew the most support?",
       "options": [
         {
@@ -187,6 +189,7 @@
       "type": "recall",
       "tier": "advanced",
       "tags": ["functionalism", "putnam"],
+      "concepts": ["pom-functionalism"],
       "prompt": "Which prominent founder of functionalism later abandoned it?",
       "answer_text": "Hilary Putnam.",
       "explanation": "Putnam introduced machine-state functionalism in the 1960s and later argued against it, notably in *Representation and Reality* (1988). The view nonetheless remains the most widely held position on consciousness among philosophers.",
@@ -211,6 +214,7 @@
       "type": "timeline",
       "tier": "advanced",
       "tags": ["history"],
+      "concepts": ["pom-functionalism", "pom-chinese-room"],
       "prompt": "Put these papers on minds and machines in date order.",
       "events": [
         {

@@ -842,6 +842,81 @@
   border-color: var(--coral);
 }
 
+/* Related on the feedback screen (SPEC 10.2, M15a). */
+.related__group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+}
+
+.related__label {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+
+.related__concepts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.related__concept {
+  min-height: var(--tap-min);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-button);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--text-small);
+  cursor: pointer;
+}
+
+.related__concept[aria-expanded='true'] {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.related__concept:disabled {
+  cursor: default;
+}
+
+.related__concept:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.related__summary {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+
+.related__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: var(--space-4);
+  font-size: var(--text-small);
+}
+
+.related__item {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.related__added {
+  margin: 0;
+  color: var(--gold);
+  font-size: var(--text-small);
+}
+
 /* Practice (SPEC 8): drill length, weak spots, confusable pairs, topic drill. */
 .practice__intro {
   display: flex;
@@ -1133,5 +1208,28 @@
 .review-card__source {
   margin: 0;
   color: var(--text-dim);
+  font-size: var(--text-small);
+}
+
+/* Stats > Concepts (SPEC 11 phase 2). */
+.concepts__detail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: 0 0 var(--space-3);
+}
+
+.concepts__summary {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+
+.concepts__topic {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  color: var(--link);
   font-size: var(--text-small);
 }
