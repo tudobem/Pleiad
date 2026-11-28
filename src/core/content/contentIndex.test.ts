@@ -44,6 +44,40 @@ describe('buildContentIndex', () => {
     expect(index.tree[0]).not.toHaveProperty('questionIds');
   });
 
+  it('lists concepts with their verified questions, and edges', () => {
+    const v = { status: 'verified' as const, verified_on: '2026-02-01' };
+    const c = pack(
+      [
+        mcq({ id: 'cons-0001', concepts: ['phi', 'gw'], ...v }),
+        mcq({ id: 'cons-0002', concepts: ['phi'], ...v }),
+        mcq({ id: 'cons-0003', concepts: ['phi'] }),
+      ],
+      {
+        concepts: {
+          nodes: [
+            { id: 'phi', label: 'Integrated information', summary: 'S.', topic: 'iit' },
+            { id: 'gw', label: 'Global workspace' },
+          ],
+          edges: [{ from: 'gw', to: 'phi', relation: 'contrasts_with' }],
+        },
+      },
+    );
+    const index = buildContentIndex([c], mergeTaxonomy([c]).taxonomy);
+    expect(index.concepts).toEqual([
+      { id: 'gw', label: 'Global workspace', pack: 'cons-pack', questionIds: ['cons-0001'] },
+      {
+        id: 'phi',
+        label: 'Integrated information',
+        summary: 'S.',
+        topic: 'iit',
+        pack: 'cons-pack',
+        questionIds: ['cons-0001', 'cons-0002'],
+      },
+    ]);
+    expect(index.conceptEdges).toEqual([{ from: 'gw', to: 'phi', relation: 'contrasts_with' }]);
+    expect(buildContentIndex([a], mergeTaxonomy([a]).taxonomy)).not.toHaveProperty('concepts');
+  });
+
   it('is deterministic regardless of input order', () => {
     const one = buildContentIndex([a, b], mergeTaxonomy([a, b]).taxonomy);
     const two = buildContentIndex([b, a], mergeTaxonomy([b, a]).taxonomy);

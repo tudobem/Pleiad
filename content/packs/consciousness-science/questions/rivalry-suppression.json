@@ -11,6 +11,7 @@
       "mode": "mcq",
       "tier": "foundational",
       "tags": ["bistable", "contrast"],
+      "concepts": ["cons-bistable"],
       "prompt": "Looking at this figure, the cube seems to flip between two orientations while the drawing never changes. Why are such figures useful to consciousness science?",
       "media": [
         {

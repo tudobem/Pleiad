@@ -94,7 +94,9 @@ export type SessionAction =
       readonly append?: SessionItem;
     } & LeaveOptions)
   /** Restart the response timer after resuming a saved session. */
-  | { readonly type: 'resume'; readonly now: number };
+  | { readonly type: 'resume'; readonly now: number }
+  /** "One more like this" (SPEC 10.2): put an item right after the current one. */
+  | { readonly type: 'insertNext'; readonly item: SessionItem };
 
 export interface StartOptions {
   readonly mode: SessionMode;
@@ -201,6 +203,16 @@ export function sessionReducer(state: SessionState, action: SessionAction): Sess
     }
     case 'resume':
       return state.phase === 'question' ? { ...state, shownAt: action.now } : state;
+    case 'insertNext': {
+      // Only from feedback, and never a question the session already holds.
+      if (state.phase !== 'feedback') return state;
+      if (state.items.some((i) => i.questionId === action.item.questionId)) return state;
+      const at = state.index + 1;
+      return {
+        ...state,
+        items: [...state.items.slice(0, at), action.item, ...state.items.slice(at)],
+      };
+    }
   }
 }
 

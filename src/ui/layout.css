@@ -84,6 +84,13 @@
     align-items: start;
   }
 
+  .concepts__columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-6);
+    align-items: start;
+  }
+
   .stats__columns {
     display: grid;
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
@@ -107,9 +114,15 @@
     min-height: calc(100dvh - 2 * var(--screen-padding));
   }
 
-  .session__aside {
+  /* A real column (the phone styles make it display: contents), scrolling if tall. */
+  .session__aside.session__aside {
     position: sticky;
     top: var(--screen-padding);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    max-height: calc(100dvh - 2 * var(--screen-padding));
+    overflow-y: auto;
     padding-top: calc(var(--tap-min) + var(--space-4));
   }
 

@@ -133,6 +133,7 @@
       "type": "attribution",
       "tier": "foundational",
       "tags": ["iit", "history"],
+      "concepts": ["cons-integrated-information"],
       "prompt": "Who proposed integrated information theory, which identifies consciousness with a system's integrated information (phi)?",
       "thinker": "giulio-tononi",
       "options": ["bernard-baars", "stanislas-dehaene", "victor-lamme"],

@@ -284,6 +284,15 @@ function StatsBody({ data }: { data: LearningData }) {
           <Heatmap days={act.days} />
         </section>
 
+        {data.index.concepts?.length ? (
+          <a class="quiet-row" href={href('stats', 'concepts')}>
+            <span class="quiet-row__text">
+              <span>{t('concepts.row')}</span>
+              <span class="quiet-row__hint">{t('concepts.rowHint')}</span>
+            </span>
+            <Icon name="chevron" size={20} />
+          </a>
+        ) : null}
         <a class="quiet-row" href={href('stats', 'calibration')}>
           <span class="quiet-row__text">
             <span>{t('calibration.row')}</span>

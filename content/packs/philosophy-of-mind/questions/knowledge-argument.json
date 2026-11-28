@@ -121,6 +121,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["jackson", "mary"],
+      "concepts": ["pom-knowledge-argument"],
       "prompt": "What does Jackson (1982) conclude from the case of Mary, the colour scientist raised in a black-and-white room?",
       "options": [
         {
@@ -162,6 +163,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "ability-hypothesis", "lewis", "nemirow"],
+      "concepts": ["pom-knowledge-argument"],
       "prompt": "According to the ability hypothesis (Lewis; Nemirow), what does Mary gain on leaving her room?",
       "options": [
         {
@@ -202,6 +204,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "phenomenal-concepts", "mary"],
+      "concepts": ["pom-knowledge-argument", "pom-phenomenal-concepts"],
       "prompt": "On the phenomenal concepts strategy, what does Mary learn when she first sees red?",
       "options": [
         {
@@ -243,6 +246,7 @@
       "type": "recall",
       "tier": "foundational",
       "tags": ["jackson", "mary"],
+      "concepts": ["pom-knowledge-argument"],
       "prompt": "What happened to Frank Jackson's own view of the knowledge argument?",
       "answer_text": "He later abandoned it and became a physicalist.",
       "explanation": "Jackson came to think that the intuition that Mary learns a new fact must be mistaken, and argued for a representationalist physicalism. The argument is still widely discussed independently of its author's later view.",
@@ -264,6 +268,7 @@
       "type": "estimation",
       "tier": "advanced",
       "tags": ["history", "jackson"],
+      "concepts": ["pom-knowledge-argument"],
       "prompt": "In what year did Frank Jackson publish \"Epiphenomenal Qualia\", which introduced Mary the colour scientist?",
       "value": 1982,
       "scale": "linear",
@@ -290,6 +295,7 @@
       "mode": "mcq",
       "tier": "foundational",
       "tags": ["jackson", "qualia"],
+      "concepts": ["pom-knowledge-argument"],
       "prompt": "Mary has learned every physical fact about colour vision inside this black-and-white room. According to Jackson, what happens when she steps out and sees the red tomato?",
       "media": [
         {

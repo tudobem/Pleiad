@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["block", "access-consciousness", "phenomenal-consciousness"],
+      "concepts": ["pom-access-phenomenal"],
       "prompt": "In Block's (1995) terms, what is access consciousness?",
       "options": [
         {
@@ -46,6 +47,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "rosenthal", "creature-consciousness", "state-consciousness"],
+      "concepts": ["pom-kinds-of-consciousness"],
       "prompt": "Which example shows that creature consciousness and state consciousness come apart?",
       "options": [
         {
@@ -88,6 +90,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["rosenthal", "transitive-consciousness"],
+      "concepts": ["pom-kinds-of-consciousness"],
       "prompt": "In Rosenthal's terminology, what is the difference between transitive and intransitive consciousness?",
       "options": [
         {
@@ -128,6 +131,7 @@
       "type": "recall",
       "tier": "foundational",
       "tags": ["qualia"],
+      "concepts": ["pom-qualia"],
       "prompt": "What are qualia?",
       "answer_text": "The felt, qualitative features of experience: what it is like, for example, to see red or taste coffee.",
       "explanation": "Qualia are the currency of the debate over phenomenal consciousness: positions differ on what they are and whether they are physical. Some philosophers, notably Dennett, deny that qualia in the full traditional sense exist.",
@@ -151,6 +155,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["block", "overflow", "sperling"],
+      "concepts": ["pom-access-phenomenal", "cons-partial-report"],
       "prompt": "How did Block (2007) use Sperling's partial-report result?",
       "options": [
         {

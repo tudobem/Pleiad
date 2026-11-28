@@ -8,6 +8,7 @@
       "type": "recall",
       "tier": "foundational",
       "tags": ["history", "baars", "global-workspace"],
+      "concepts": ["cons-global-workspace"],
       "prompt": "In Baars's global workspace theory (1988), what makes a content conscious?",
       "answer_text": "Being selected into a limited-capacity global workspace and broadcast to the many specialised, unconscious processors.",
       "explanation": "Baars pictured many parallel specialist processors competing for access to a shared workspace; the winning content is made globally available. Dehaene and colleagues later developed this into the neural global neuronal workspace theory.",
@@ -31,6 +32,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "crick", "koch", "neural-correlates"],
+      "concepts": ["cons-ncc"],
       "prompt": "What research strategy did Crick and Koch (1990) help establish?",
       "options": [
         {
@@ -71,6 +73,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "history", "hard-problem", "access-phenomenal"],
+      "concepts": ["pom-hard-problem", "pom-access-phenomenal"],
       "prompt": "Which pairing of author and distinction is correct?",
       "options": [
         {
@@ -111,6 +114,7 @@
       "type": "recall",
       "tier": "advanced",
       "tags": ["neural-correlates", "definition"],
+      "concepts": ["cons-ncc"],
       "prompt": "How is a neural correlate of consciousness (NCC) for a specific experience standardly defined?",
       "answer_text": "The minimal neural mechanisms jointly sufficient for that specific conscious experience.",
       "explanation": "'Minimal' excludes background conditions such as a working heart or brainstem arousal, and 'sufficient' excludes mere correlates such as the consequences of an experience. A frequent confusion is to equate the NCC with any activity that differs between conscious and unconscious trials.",
@@ -136,6 +140,7 @@
       "type": "timeline",
       "tier": "advanced",
       "tags": ["history"],
+      "concepts": ["cons-ncc"],
       "prompt": "Put these milestones of the modern science of consciousness in date order.",
       "events": [
         {

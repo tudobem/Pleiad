@@ -171,6 +171,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["explanatory-gap", "levine"],
+      "concepts": ["pom-explanatory-gap"],
       "prompt": "What is the 'explanatory gap', in Levine's (1983) sense?",
       "options": [
         {
@@ -208,6 +209,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "explanatory-gap", "levine", "epistemic-gap"],
+      "concepts": ["pom-explanatory-gap"],
       "prompt": "What was Levine's own view of the explanatory gap?",
       "options": [
         {
@@ -246,6 +248,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["nagel", "subjectivity"],
+      "concepts": ["pom-subjectivity"],
       "prompt": "What did Nagel (1974) himself conclude about physicalism?",
       "options": [
         {
@@ -283,6 +286,7 @@
       "type": "match",
       "tier": "advanced",
       "tags": ["positions", "objections"],
+      "concepts": ["pom-functionalism", "pom-identity-theory"],
       "prompt": "Match each position to its standard objection.",
       "pairs": [
         {
@@ -343,6 +347,7 @@
       "type": "match",
       "tier": "foundational",
       "tags": ["people", "arguments"],
+      "concepts": ["pom-hard-problem"],
       "prompt": "Match each argument or idea to its author.",
       "pairs": [
         {
@@ -408,6 +413,7 @@
       "type": "timeline",
       "tier": "foundational",
       "tags": ["history"],
+      "concepts": ["pom-hard-problem"],
       "prompt": "Put these works on the mind and consciousness in date order.",
       "events": [
         {

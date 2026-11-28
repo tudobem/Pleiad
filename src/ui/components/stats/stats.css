@@ -104,3 +104,13 @@
   outline: 1px solid var(--gold);
   outline-offset: 1px;
 }
+
+/* A stat bar that expands (Stats > Concepts). */
+.stat-bar--button {
+  width: 100%;
+  border: none;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}

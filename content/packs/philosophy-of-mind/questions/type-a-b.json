@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "type-a", "type-b", "explanatory-gap"],
+      "concepts": ["pom-physicalism-types"],
       "prompt": "In Chalmers's (2003) taxonomy, how does Type-B physicalism differ from Type-A?",
       "options": [
         {
@@ -45,6 +46,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["phenomenal-concepts", "loar", "papineau"],
+      "concepts": ["pom-phenomenal-concepts"],
       "prompt": "What is the core claim of the phenomenal concepts strategy?",
       "options": [
         {
@@ -85,6 +87,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["phenomenal-concepts", "chalmers", "master-argument"],
+      "concepts": ["pom-phenomenal-concepts"],
       "prompt": "What dilemma does Chalmers's 'master argument' (2007) pose for the phenomenal concepts strategy?",
       "options": [
         {
@@ -124,6 +127,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["type-c", "chalmers"],
+      "concepts": ["pom-physicalism-types"],
       "prompt": "What does Type-C physicalism hold, and what does Chalmers argue about it?",
       "options": [
         {

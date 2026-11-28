@@ -8,6 +8,7 @@
       "type": "recall",
       "tier": "foundational",
       "tags": ["meta-problem", "chalmers"],
+      "concepts": ["pom-meta-problem"],
       "prompt": "What is the meta-problem of consciousness?",
       "answer_text": "The problem of explaining why we judge and report that consciousness is hard to explain, in terms that do not presuppose consciousness.",
       "explanation": "Chalmers (2018) proposed it because problem intuitions are reports and judgements, which are behaviour and so can be studied empirically. It turns an untestable question into a testable one.",
@@ -27,6 +28,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "meta-problem", "illusionism"],
+      "concepts": ["pom-meta-problem", "pom-illusionism"],
       "prompt": "How do illusionists and realists differ on what solving the meta-problem would achieve?",
       "options": [
         {

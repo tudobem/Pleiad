@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["property-dualism", "chalmers", "naturalistic-dualism"],
+      "concepts": ["pom-property-dualism"],
       "prompt": "What does Chalmers's 'naturalistic dualism' add to property dualism?",
       "options": [
         {
@@ -44,6 +45,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["mental-causation", "kim", "epiphenomenalism"],
+      "concepts": ["pom-mental-causation", "pom-property-dualism"],
       "prompt": "Why does the causal exclusion argument (Kim 1998) push property dualism towards epiphenomenalism?",
       "options": [
         {
@@ -82,6 +84,7 @@
       "type": "estimation",
       "tier": "foundational",
       "tags": ["history", "descartes"],
+      "concepts": ["cons-substance-dualism"],
       "prompt": "When did Descartes publish the Meditations on First Philosophy?",
       "value": 1641,
       "scale": "linear",

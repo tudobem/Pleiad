@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["russellian-monism", "russell"],
+      "concepts": ["pom-panpsychism"],
       "prompt": "What observation of Russell's (1927) motivates Russellian monism?",
       "options": [
         {
@@ -47,6 +48,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["panpsychism", "combination-problem"],
+      "concepts": ["pom-combination-problem"],
       "prompt": "What is the combination problem for panpsychism?",
       "options": [
         {
@@ -86,6 +88,7 @@
       "type": "mcq",
       "tier": "expert",
       "tags": ["panpsychism", "galen-strawson", "emergence"],
+      "concepts": ["pom-panpsychism"],
       "prompt": "Why does Galen Strawson (2006) argue that 'realistic' physicalism entails panpsychism?",
       "options": [
         {

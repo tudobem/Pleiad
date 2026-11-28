@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "illusionism", "frankish", "dennett"],
+      "concepts": ["pom-illusionism"],
       "prompt": "What does illusionism (Frankish 2016) claim about phenomenal consciousness?",
       "options": [
         {
@@ -48,6 +49,7 @@
       "type": "recall",
       "tier": "advanced",
       "tags": ["illusionism", "frankish"],
+      "concepts": ["pom-illusionism"],
       "prompt": "What does Frankish call the problem that replaces the hard problem on illusionism?",
       "answer_text": "The illusion problem: explaining why we are so strongly disposed to think we have phenomenal experiences.",
       "explanation": "If phenomenal consciousness is illusory, the task is to explain the illusion in ordinary physical terms. Graziano's attention schema theory can be read as one proposed solution.",
@@ -67,6 +69,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["illusionism", "objection"],
+      "concepts": ["pom-illusionism"],
       "prompt": "What is the most common objection to illusionism?",
       "options": [
         {

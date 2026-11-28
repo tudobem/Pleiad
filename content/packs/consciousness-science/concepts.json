@@ -1,0 +1,237 @@
+{
+  "$schema": "../../../schema/concepts.schema.json",
+  "nodes": [
+    {
+      "id": "cons-substance-dualism",
+      "label": "Substance dualism",
+      "summary": "Descartes's view that mind and body are two distinct kinds of thing: a thinking substance and an extended one.",
+      "topic": "hist-early"
+    },
+    {
+      "id": "cons-interaction-problem",
+      "label": "The interaction problem",
+      "summary": "The challenge, pressed by Elisabeth of Bohemia, of explaining how an unextended mind could move an extended body.",
+      "topic": "hist-early"
+    },
+    {
+      "id": "cons-unity",
+      "label": "Unity of consciousness",
+      "summary": "The way experiences at a time seem to belong to one subject; Kant tied it to a unifying act of the mind, and split-brain cases put it to an empirical test.",
+      "topic": "hist-early"
+    },
+    {
+      "id": "cons-personal-identity",
+      "label": "Personal identity",
+      "summary": "What makes someone the same person over time; Locke grounded it in continuity of consciousness and memory rather than of substance.",
+      "topic": "hist-early"
+    },
+    {
+      "id": "cons-introspection",
+      "label": "Introspection as a method",
+      "summary": "Trained self-observation of experience, the main method of early experimental psychology, and the source of disputes such as the imageless-thought controversy.",
+      "topic": "hist-experimental"
+    },
+    {
+      "id": "cons-psychophysics",
+      "label": "Psychophysics",
+      "summary": "Measuring lawful relations between physical stimuli and reported sensation, a programme founded by Fechner.",
+      "topic": "hist-experimental"
+    },
+    {
+      "id": "cons-behaviourism",
+      "label": "Behaviourism",
+      "summary": "The programme, launched by Watson, of studying only observable behaviour and setting introspection aside.",
+      "topic": "hist-experimental"
+    },
+    {
+      "id": "cons-unconscious-inference",
+      "label": "Unconscious inference",
+      "summary": "Helmholtz's idea that perception draws quick, unnoticed conclusions from sensory cues, often seen as a forerunner of predictive accounts.",
+      "topic": "hist-experimental"
+    },
+    {
+      "id": "cons-signal-detection",
+      "label": "Signal detection theory",
+      "summary": "A framework that separates how well an observer tells signal from noise (sensitivity) from how ready they are to say yes (criterion).",
+      "topic": "hist-cognitive-clinic"
+    },
+    {
+      "id": "cons-partial-report",
+      "label": "Partial report",
+      "summary": "Sperling's finding that people can report any cued part of a brief display better than the whole, later central to the debate over whether experience overflows access.",
+      "topic": "hist-cognitive-clinic"
+    },
+    {
+      "id": "cons-dissociation",
+      "label": "Clinical dissociations",
+      "summary": "Cases such as blindsight and split-brain patients, where processing and report come apart, used to probe what consciousness adds.",
+      "topic": "hist-cognitive-clinic"
+    },
+    {
+      "id": "cons-arousal",
+      "label": "Arousal and wakefulness",
+      "summary": "The level of consciousness, supported by brainstem and thalamic systems, as distinct from what one is conscious of.",
+      "topic": "hist-cognitive-clinic"
+    },
+    {
+      "id": "cons-volition",
+      "label": "Timing of volition",
+      "summary": "Experiments, starting with Libet's, that compare when brain activity before a movement begins with when people report deciding to move; what they show is disputed.",
+      "topic": "hist-cognitive-clinic"
+    },
+    {
+      "id": "cons-ncc",
+      "label": "Neural correlates of consciousness",
+      "summary": "The minimal neural activity sufficient for a specific conscious experience, sought by contrasting conscious and unconscious conditions.",
+      "topic": "neural-correlates"
+    },
+    {
+      "id": "cons-bistable",
+      "label": "Bistable perception",
+      "summary": "Displays such as the Necker cube that switch between interpretations while the input stays the same, so experience changes without the stimulus changing.",
+      "topic": "rivalry-suppression"
+    },
+    {
+      "id": "cons-global-workspace",
+      "label": "Global workspace",
+      "summary": "According to global workspace theory, a content becomes conscious when it is broadcast to many specialised processes at once.",
+      "topic": "global-workspace"
+    },
+    {
+      "id": "cons-integrated-information",
+      "label": "Integrated information",
+      "summary": "According to integrated information theory, consciousness corresponds to how unified and irreducible a system's cause-effect structure is, measured as phi.",
+      "topic": "iit"
+    },
+    {
+      "id": "cons-covert-awareness",
+      "label": "Covert awareness",
+      "summary": "Signs of awareness, such as brain activity that follows instructions, in patients who cannot show it through behaviour.",
+      "topic": "hist-testing"
+    },
+    {
+      "id": "cons-pci",
+      "label": "Perturbational complexity",
+      "summary": "Gauging the capacity for consciousness from how complex and widespread the brain's response to a magnetic pulse is, without relying on report.",
+      "topic": "pci"
+    },
+    {
+      "id": "cons-adversarial-testing",
+      "label": "Adversarial testing of theories",
+      "summary": "Rival theorists agree in advance on experiments whose outcomes would count against their own predictions.",
+      "topic": "hist-testing"
+    }
+  ],
+  "edges": [
+    {
+      "from": "cons-substance-dualism",
+      "to": "cons-interaction-problem",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cons-substance-dualism",
+      "to": "pom-property-dualism",
+      "relation": "contrasts_with"
+    },
+    {
+      "from": "cons-interaction-problem",
+      "to": "pom-mental-causation",
+      "relation": "related"
+    },
+    {
+      "from": "cons-personal-identity",
+      "to": "cons-unity",
+      "relation": "related"
+    },
+    {
+      "from": "cons-unity",
+      "to": "cons-dissociation",
+      "relation": "related"
+    },
+    {
+      "from": "cons-introspection",
+      "to": "cons-behaviourism",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cons-introspection",
+      "to": "pom-introspective-reliability",
+      "relation": "related"
+    },
+    {
+      "from": "cons-behaviourism",
+      "to": "pom-behaviourism",
+      "relation": "related"
+    },
+    {
+      "from": "cons-psychophysics",
+      "to": "cons-signal-detection",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cons-unconscious-inference",
+      "to": "cons-dissociation",
+      "relation": "related"
+    },
+    {
+      "from": "cons-partial-report",
+      "to": "pom-access-phenomenal",
+      "relation": "related"
+    },
+    {
+      "from": "cons-arousal",
+      "to": "cons-covert-awareness",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cons-dissociation",
+      "to": "cons-ncc",
+      "relation": "related"
+    },
+    {
+      "from": "cons-ncc",
+      "to": "cons-bistable",
+      "relation": "related"
+    },
+    {
+      "from": "cons-ncc",
+      "to": "cons-global-workspace",
+      "relation": "related"
+    },
+    {
+      "from": "cons-global-workspace",
+      "to": "cons-integrated-information",
+      "relation": "contrasts_with"
+    },
+    {
+      "from": "cons-global-workspace",
+      "to": "pom-access-phenomenal",
+      "relation": "related"
+    },
+    {
+      "from": "cons-global-workspace",
+      "to": "cons-adversarial-testing",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cons-integrated-information",
+      "to": "cons-adversarial-testing",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cons-integrated-information",
+      "to": "cons-pci",
+      "relation": "related"
+    },
+    {
+      "from": "cons-pci",
+      "to": "cons-covert-awareness",
+      "relation": "related"
+    },
+    {
+      "from": "cons-volition",
+      "to": "pom-mental-causation",
+      "relation": "related"
+    }
+  ]
+}

@@ -8,6 +8,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "wundt", "introspection"],
+      "concepts": ["cons-introspection"],
       "prompt": "What was the explicit target of the experimental psychology Wundt pursued at his Leipzig laboratory, founded in 1879?",
       "options": [
         {
@@ -47,6 +48,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["contrast", "history", "james", "titchener", "structuralism"],
+      "concepts": ["cons-introspection"],
       "prompt": "Which pairing of psychologist and approach is correct?",
       "options": [
         {
@@ -88,6 +90,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["history", "fechner", "psychophysics"],
+      "concepts": ["cons-psychophysics"],
       "prompt": "What did Fechner's *Elemente der Psychophysik* (1860) provide?",
       "options": [
         {
@@ -124,6 +127,7 @@
       "type": "recall",
       "tier": "advanced",
       "tags": ["history", "donders", "subtraction-method"],
+      "concepts": ["cons-psychophysics"],
       "prompt": "What is the logic of Donders's subtraction method?",
       "answer_text": "Subtract the reaction time of a simpler task from that of a task adding one mental operation; the difference estimates how long that operation takes.",
       "explanation": "The method assumes that inserting a stage leaves the other stages unchanged ('pure insertion'). The same contrast logic underlies much brain imaging, including conscious-versus-unconscious contrasts.",
@@ -144,6 +148,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["history", "helmholtz", "unconscious-inference"],
+      "concepts": ["cons-unconscious-inference"],
       "prompt": "What did Helmholtz mean by 'unconscious inference' in perception?",
       "options": [
         {
@@ -180,6 +185,7 @@
       "type": "mcq",
       "tier": "advanced",
       "tags": ["contrast", "history", "introspection", "imageless-thought"],
+      "concepts": ["cons-introspection"],
       "prompt": "In the imageless-thought controversy (roughly 1901 to 1910), what did Külpe's Würzburg school report?",
       "options": [
         {
@@ -220,6 +226,7 @@
       "type": "mcq",
       "tier": "foundational",
       "tags": ["history", "watson", "behaviourism"],
+      "concepts": ["cons-behaviourism"],
       "prompt": "What did Watson propose in his 1913 behaviourist manifesto?",
       "options": [
         {
@@ -257,6 +264,7 @@
       "type": "recall",
       "tier": "advanced",
       "tags": ["history", "ryle", "ghost-in-the-machine"],
+      "concepts": ["cons-behaviourism", "pom-behaviourism"],
       "prompt": "Why does Ryle (1949) call the Cartesian 'ghost in the machine' a category mistake?",
       "answer_text": "Because it treats the mind as a further inner thing alongside the body, when mental talk describes how a person is disposed to behave; like asking where the university is after seeing its colleges.",
       "explanation": "Ryle's logical behaviourism did not deny that people think and feel; it denied that thinking and feeling are hidden inner episodes. Its descendants include functionalism.",
@@ -278,6 +286,7 @@
       "type": "timeline",
       "tier": "foundational",
       "tags": ["history"],
+      "concepts": ["cons-introspection", "cons-psychophysics"],
       "prompt": "Put these events in the rise of experimental psychology in date order.",
       "events": [
         {

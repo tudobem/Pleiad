@@ -42,6 +42,8 @@ export interface SessionController {
   next(options?: LeaveOptions): void;
   /** When the card would be due if the user leaves with these options; null in practice mode. */
   nextDue(options?: LeaveOptions): number | null;
+  /** "One more like this" (SPEC 10.2): ask the given item next. */
+  insertNext(item: SessionItem): void;
 }
 
 export function useSession(initial: SessionState, data: LearningData): SessionController {
@@ -135,5 +137,6 @@ export function useSession(initial: SessionState, data: LearningData): SessionCo
     override: (correct) => dispatch({ type: 'override', correct }),
     next,
     nextDue,
+    insertNext: (item) => dispatch({ type: 'insertNext', item }),
   };
 }
