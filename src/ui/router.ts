@@ -13,6 +13,7 @@ export const ROUTES = [
   'session',
   'welcome',
   'review',
+  'map',
 ] as const;
 export type Route = (typeof ROUTES)[number];
 export const TAB_ROUTES: readonly Route[] = ['today', 'practice', 'stats', 'library', 'settings'];

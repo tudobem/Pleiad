@@ -6,6 +6,7 @@ import { needsOnboarding } from '../core/onboarding/pace.ts';
 import { useEffect } from 'preact/hooks';
 import { SessionScreen } from './screens/SessionScreen.tsx';
 import { CalibrationScreen } from './screens/CalibrationScreen.tsx';
+import { MapScreen } from './screens/MapScreen.tsx';
 import { ConceptsScreen } from './screens/ConceptsScreen.tsx';
 import { LibraryScreen } from './screens/LibraryScreen.tsx';
 import { RewardsScreen, StatsScreen } from './screens/StatsScreen.tsx';
@@ -50,6 +51,7 @@ export function App() {
   useOnboardingRedirect(route);
 
   if (route === 'session') return <SessionScreen />;
+  if (route === 'map') return <MapScreen {...(location.id ? { subjectId: location.id } : {})} />;
   if (route === 'welcome') {
     return <WelcomeScreen {...(location.id ? { step: location.id } : {})} />;
   }

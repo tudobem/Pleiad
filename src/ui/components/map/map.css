@@ -1,0 +1,247 @@
+/* Constellation map and Today hero (DESIGN 4.1, 4.9). Tokens only. */
+
+.sky-line {
+  stroke-width: 1.5;
+}
+
+.sky-line--figure {
+  stroke: var(--track);
+}
+
+.sky-line--prerequisite {
+  stroke: var(--gold);
+  stroke-dasharray: 4 5;
+  opacity: 0.45;
+}
+
+.sky-star--empty {
+  fill: none;
+  stroke: var(--text-dim);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+  opacity: 0.55;
+  vector-effect: non-scaling-stroke;
+}
+
+.sky-star--unlit {
+  fill: var(--text-dim);
+  opacity: 0.75;
+}
+
+.sky-star--lit {
+  fill: var(--gold);
+}
+
+.sky-star--b1 {
+  opacity: 0.45;
+}
+
+.sky-star--b2 {
+  opacity: 0.65;
+}
+
+.sky-star--b3 {
+  opacity: 0.85;
+  filter: drop-shadow(0 0 4px var(--gold));
+}
+
+.sky-star--b4 {
+  filter: drop-shadow(0 0 8px var(--gold));
+  animation: sky-twinkle var(--twinkle-duration) ease-in-out infinite;
+}
+
+@keyframes sky-twinkle {
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.sky-ring {
+  fill: none;
+  stroke: var(--coral);
+  stroke-width: 1.5;
+  opacity: 0.8;
+  vector-effect: non-scaling-stroke;
+}
+
+.sky-hit {
+  fill: var(--transparent);
+}
+
+.sky-link {
+  cursor: pointer;
+  outline: none;
+}
+
+.sky-link:focus .sky-hit {
+  stroke: var(--gold);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.sky-label {
+  fill: var(--text-muted);
+  font-family: var(--font-body);
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.sky-subject {
+  fill: var(--text);
+  font-family: var(--font-heading);
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+/* Today hero. */
+.hero-sky {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  margin: var(--space-2) 0;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.hero-sky:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: var(--radius-option);
+}
+
+.hero-sky__svg {
+  width: 100%;
+  height: 180px;
+}
+
+.hero-sky__caption {
+  font-size: var(--text-caption);
+}
+
+/* Full-screen map (DESIGN 4.9). */
+.starmap {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  padding-top: env(safe-area-inset-top);
+}
+
+.starmap__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--screen-padding) 0;
+}
+
+.starmap__title {
+  flex: 1;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-h2);
+  font-weight: var(--weight-semibold);
+}
+
+/* One scrollable row, so the map keeps its height on phones. */
+.chips.starmap__subjects {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: var(--space-2) var(--screen-padding);
+  scrollbar-width: none;
+}
+
+.starmap__subjects > * {
+  flex-shrink: 0;
+}
+
+.starmap__loading {
+  padding: var(--screen-padding);
+}
+
+.starmap__canvas {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.starmap__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.starmap__hint {
+  position: absolute;
+  left: var(--screen-padding);
+  right: calc(var(--screen-padding) + var(--tap-min) + var(--space-3));
+  bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  margin: 0;
+  color: var(--text-dim);
+  font-size: var(--text-caption);
+  pointer-events: none;
+}
+
+.starmap__controls {
+  position: absolute;
+  right: var(--screen-padding);
+  bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.starmap__control {
+  display: grid;
+  place-items: center;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.starmap__control:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.starmap__list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 var(--screen-padding) calc(var(--space-6) + env(safe-area-inset-bottom));
+}
+
+.starmap__rows {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.starmap__row {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  color: var(--text);
+  font-size: var(--text-small);
+  text-decoration: none;
+}
+
+.starmap__row--empty,
+.starmap__row--unlit {
+  color: var(--text-muted);
+}
+
+.starmap__row:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
