@@ -12,7 +12,9 @@ export async function saveFile(
   const file = new File([text], name, { type });
   if (typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] })) {
     try {
-      await navigator.share({ files: [file], title: name });
+      // Files only: with a title, some share targets (the Claude app, Notes)
+      // keep the title text and drop the file, so only the name arrived.
+      await navigator.share({ files: [file] });
       return 'shared';
     } catch (error) {
       if (error instanceof DOMException && error.name === 'AbortError') return 'cancelled';
