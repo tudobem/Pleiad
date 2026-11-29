@@ -205,7 +205,7 @@
       "created": "2026-11-26"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "cons-gwt-0007",
       "pack": "consciousness-science",
@@ -262,10 +262,11 @@
         {
           "citation": "Baars, B. J. (1988). A Cognitive Theory of Consciousness. Cambridge University Press."
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "cons-gwt-0008",
       "pack": "consciousness-science",
@@ -282,7 +283,8 @@
         {
           "citation": "Baars, B. J. (1988). A Cognitive Theory of Consciousness. Cambridge University Press."
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     }
   ]
 }

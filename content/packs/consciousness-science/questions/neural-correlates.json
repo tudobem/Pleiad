@@ -190,7 +190,7 @@
       "created": "2026-11-26"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "cons-ncc-0007",
       "pack": "consciousness-science",
@@ -214,10 +214,11 @@
           "citation": "Azevedo, F. A. C., et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology, 513(5), 532-541.",
           "url": "https://doi.org/10.1002/cne.21974"
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "cons-ncc-0008",
       "pack": "consciousness-science",
@@ -258,7 +259,8 @@
           "citation": "Azevedo, F. A. C., et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology, 513(5), 532-541.",
           "url": "https://doi.org/10.1002/cne.21974"
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "$schema": "../../../../schema/questions-file.schema.json",
   "questions": [
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "cons-rivalry-0001",
       "pack": "consciousness-science",
@@ -45,7 +45,8 @@
           "citation": "Sterzer, P., Kleinschmidt, A., & Rees, G. (2009). The neural bases of multistable perception. Trends in Cognitive Sciences, 13(7), 310-318.",
           "url": "https://doi.org/10.1016/j.tics.2009.04.006"
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     }
   ]
 }

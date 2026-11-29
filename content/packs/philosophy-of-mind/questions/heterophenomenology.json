@@ -121,7 +121,7 @@
       "verified_on": "2026-11-26"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "pom-heterophenomenology-0004",
       "pack": "philosophy-of-mind",
@@ -138,7 +138,8 @@
         {
           "citation": "Dennett, D. C. (1991). Consciousness Explained. Little, Brown."
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     }
   ]
 }

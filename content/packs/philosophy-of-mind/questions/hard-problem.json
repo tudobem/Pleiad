@@ -337,8 +337,9 @@
           "url": "https://doi.org/10.1093/mind/XCVIII.391.349"
         }
       ],
-      "status": "draft",
-      "created": "2026-11-25"
+      "status": "verified",
+      "created": "2026-11-25",
+      "verified_on": "2026-11-28"
     },
     {
       "id": "pom-hard-problem-0005",
@@ -401,11 +402,12 @@
           "url": "https://doi.org/10.1093/mind/XCVIII.391.349"
         }
       ],
-      "status": "draft",
-      "created": "2026-11-25"
+      "status": "verified",
+      "created": "2026-11-25",
+      "verified_on": "2026-11-28"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "pom-hard-problem-0006",
       "pack": "philosophy-of-mind",
@@ -442,7 +444,8 @@
         {
           "citation": "Chalmers, D. J. (1995). Facing up to the problem of consciousness. Journal of Consciousness Studies, 2(3), 200-219."
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     }
   ]
 }

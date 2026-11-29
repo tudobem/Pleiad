@@ -132,7 +132,7 @@
       "verified_on": "2026-11-25"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "cons-hist-founding-0005",
       "pack": "consciousness-science",
@@ -175,7 +175,8 @@
         {
           "citation": "Crick, F. (1994). The Astonishing Hypothesis: The Scientific Search for the Soul. Scribner."
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     }
   ]
 }

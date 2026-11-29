@@ -278,7 +278,7 @@
       "verified_on": "2026-11-25"
     },
     {
-      "status": "draft",
+      "status": "verified",
       "created": "2026-11-28",
       "id": "cons-hist-experimental-0009",
       "pack": "consciousness-science",
@@ -318,7 +318,8 @@
           "citation": "Watson, J. B. (1913). Psychology as the behaviorist views it. Psychological Review, 20(2), 158-177.",
           "url": "https://doi.org/10.1037/h0074428"
         }
-      ]
+      ],
+      "verified_on": "2026-11-28"
     }
   ]
 }

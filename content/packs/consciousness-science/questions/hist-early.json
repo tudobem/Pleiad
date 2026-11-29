@@ -271,8 +271,9 @@
           "citation": "Fechner, G. T. (1860). Elemente der Psychophysik. Leipzig: Breitkopf und Härtel."
         }
       ],
-      "status": "draft",
-      "created": "2026-11-25"
+      "status": "verified",
+      "created": "2026-11-25",
+      "verified_on": "2026-11-28"
     }
   ]
 }
