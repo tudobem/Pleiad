@@ -95,3 +95,36 @@ describe('theme (M16)', () => {
     expect(normalizeSettings({ theme: 'sepia' as never }).theme).toBe('dark');
   });
 });
+
+describe('read-aloud (M17)', () => {
+  it('defaults to the button on, auto-read off, normal rate and the device voice', () => {
+    const s = normalizeSettings(undefined);
+    expect(s.speechButton).toBe(true);
+    expect(s.speechAuto).toBe(false);
+    expect(s.speechRate).toBe('normal');
+    expect('speechVoice' in s).toBe(false);
+  });
+
+  it('keeps valid values and drops invalid ones', () => {
+    const s = normalizeSettings({
+      speechButton: false,
+      speechAuto: true,
+      speechRate: 'faster',
+      speechVoice: 'com.apple.voice.Samantha',
+    });
+    expect(s).toMatchObject({
+      speechButton: false,
+      speechAuto: true,
+      speechRate: 'faster',
+      speechVoice: 'com.apple.voice.Samantha',
+    });
+    const bad = normalizeSettings({
+      speechButton: 'yes' as never,
+      speechRate: 'fast' as never,
+      speechVoice: '' as never,
+    });
+    expect(bad.speechButton).toBe(true);
+    expect(bad.speechRate).toBe('normal');
+    expect('speechVoice' in bad).toBe(false);
+  });
+});

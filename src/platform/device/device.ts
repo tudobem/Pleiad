@@ -1,6 +1,7 @@
 import type { Device } from '../../core/device.ts';
 import { saveFile } from '../share/shareFile.ts';
 import { applyTheme } from './theme.ts';
+import { createWebSpeech } from '../speech/webSpeech.ts';
 
 const USAGE_KEY = 'pleiad.usage';
 
@@ -27,6 +28,7 @@ export const browserDevice: Omit<Device, 'onUpdateReady' | 'applyUpdate'> = {
   },
   reload: () => window.location.reload(),
   applyTheme,
+  speech: createWebSpeech(),
 };
 
 /** Ask the browser to keep our storage; never relied on (SPEC 18). */

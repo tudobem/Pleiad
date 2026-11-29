@@ -16,7 +16,9 @@ export type IconName =
   | 'minus'
   | 'fit'
   | 'list'
-  | 'map';
+  | 'map'
+  | 'speaker'
+  | 'stop';
 
 const PATHS: Record<IconName, string> = {
   today: 'M12 3l2.2 5.6L20 9.3l-4.4 3.9 1.3 5.8L12 16l-4.9 3 1.3-5.8L4 9.3l5.8-.7z',
@@ -37,6 +39,8 @@ const PATHS: Record<IconName, string> = {
   fit: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
   list: 'M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01',
   map: 'M5 17l4-9 6 4 4-8M5 17h.01M9 8h.01M15 12h.01M19 4h.01',
+  speaker: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11',
+  stop: 'M7 7h10v10H7z',
 };
 
 export function Icon({ name, size = 24 }: { name: IconName; size?: number }) {

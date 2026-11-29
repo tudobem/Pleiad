@@ -76,3 +76,14 @@ describe('estimation keys', () => {
     expect(keyCommand('1', { ...ctx, optionCount: 0 })).toBeNull();
   });
 });
+
+describe('read-aloud key (M17)', () => {
+  it('R reads or stops in both phases when read-aloud is shown', () => {
+    expect(keyCommand('r', ctx({ canSpeak: true }))).toEqual({ kind: 'speak' });
+    expect(keyCommand('R', ctx({ phase: 'feedback', canSpeak: true }))).toEqual({
+      kind: 'speak',
+    });
+    expect(keyCommand('r', ctx())).toBeNull();
+    expect(keyCommand('r', ctx({ canSpeak: true, busy: true }))).toBeNull();
+  });
+});

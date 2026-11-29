@@ -24,6 +24,8 @@ import { t, type StringId } from '../strings.ts';
 import { useLearning } from '../useLearning.ts';
 import { useSession } from '../useSession.ts';
 import { useSessionKeys } from '../useSessionKeys.ts';
+import { useSpeech } from '../useSpeech.ts';
+import { feedbackScript, questionScript } from '../speechScript.ts';
 import './screens.css';
 
 export function SessionScreen() {
@@ -70,7 +72,36 @@ function Session({ initial, data }: { initial: SessionState; data: LearningData 
     state.phase === 'question' &&
     CONFIDENCE_TYPES.includes(question.type as Response['type']) &&
     !(question.type === 'image' && question.mode === 'hotspot');
-  useSessionKeys({ ...session, asksConfidence });
+  // Read-aloud (M17): never logged, never touches scheduling.
+  const speech = useSpeech(data.settings);
+  const canSpeak = data.settings.speechButton && speech.available && !!question && !!item;
+  const onFeedback = state.phase === 'feedback' && !!pending;
+  const toggleSpeech = () => {
+    if (speech.speaking) return speech.stop();
+    if (!question || !item) return;
+    speech.speak(
+      onFeedback
+        ? feedbackScript(question, pending.correct)
+        : questionScript(question, item.layout),
+    );
+  };
+  const speakKey = `${state.index}:${state.phase}:${question?.id ?? ''}`;
+  useEffect(() => {
+    // A new item or phase stops reading; a new question is read when asked to.
+    if (
+      question &&
+      item &&
+      state.phase === 'question' &&
+      data.settings.speechAuto &&
+      data.settings.speechButton &&
+      speech.available
+    ) {
+      speech.speak(questionScript(question, item.layout));
+    } else {
+      speech.stop();
+    }
+  }, [speakKey, speech.available]);
+  useSessionKeys({ ...session, asksConfidence, canSpeak, onSpeak: toggleSpeech });
   const total = state.placement
     ? Math.max(PLACEMENT_LENGTH, state.items.length)
     : state.items.length;
@@ -158,6 +189,16 @@ function Session({ initial, data }: { initial: SessionState; data: LearningData 
           <span class="session__count" aria-hidden="true">
             {t('session.progress', { current: position, total })}
           </span>
+          {canSpeak ? (
+            <button
+              type="button"
+              class={`session__speak${speech.speaking ? ' session__speak--on' : ''}`}
+              aria-label={speech.speaking ? t('speech.stop') : t('speech.read')}
+              onClick={toggleSpeech}
+            >
+              <Icon name={speech.speaking ? 'stop' : 'speaker'} />
+            </button>
+          ) : null}
         </header>
 
         {feedback && !recall ? (
@@ -232,6 +273,7 @@ function Session({ initial, data }: { initial: SessionState; data: LearningData 
                     ? 'session.keysShortConfidence'
                     : 'session.keysOther',
             )}
+            {canSpeak ? t('speech.keys') : ''}
           </p>
         </div>
       </div>

@@ -7,7 +7,8 @@ export type KeyCommand =
   | { readonly kind: 'check' }
   | { readonly kind: 'next' }
   | { readonly kind: 'rate'; readonly rating: Rating }
-  | { readonly kind: 'confidence'; readonly confidence: Confidence };
+  | { readonly kind: 'confidence'; readonly confidence: Confidence }
+  | { readonly kind: 'speak' };
 
 export interface KeyContext {
   readonly phase: 'question' | 'feedback';
@@ -19,6 +20,8 @@ export interface KeyContext {
   readonly busy: boolean;
   /** Confidence chips are shown for this question (SPEC 9). */
   readonly asksConfidence?: boolean;
+  /** The read-aloud button is shown (M17): R reads or stops. */
+  readonly canSpeak?: boolean;
 }
 
 const CONFIDENCE_KEYS: Readonly<Record<string, Confidence>> = {
@@ -34,13 +37,15 @@ const MAX_BINS = 6;
 /**
  * Map a key (KeyboardEvent.key) to a session command: 1 to 5 choose an MCQ
  * option, Space or Enter check, reveal or continue, 1 to 4 rate a revealed
- * recall item; Q, W, E choose Guess, Fairly sure, Certain where asked.
+ * recall item; Q, W, E choose Guess, Fairly sure, Certain where asked; R
+ * reads the screen aloud or stops, where read-aloud is shown.
  * Returns null when the key does nothing here.
  */
 export function keyCommand(key: string, ctx: KeyContext): KeyCommand | null {
   if (ctx.busy) return null;
   const digit = /^[1-9]$/.test(key) ? Number(key) : 0;
   const confirm = key === ' ' || key === 'Enter';
+  if (ctx.canSpeak && key.toLowerCase() === 'r') return { kind: 'speak' };
 
   if (ctx.phase === 'question') {
     const confidence = CONFIDENCE_KEYS[key.toLowerCase()];

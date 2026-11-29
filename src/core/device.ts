@@ -6,6 +6,7 @@ export type SaveResult = 'shared' | 'downloaded' | 'cancelled';
  * platform implements it (SPEC 3.2).
  */
 import type { Theme } from './settings.ts';
+import type { Speech } from './speech/speech.ts';
 
 export interface Device {
   /** Share sheet where it accepts files (iOS: Save to Files), else a download. */
@@ -31,4 +32,6 @@ export interface Device {
    * next start paints the right background before the app loads.
    */
   applyTheme(theme: Theme): void;
+  /** Read-aloud with on-device English voices (M17). */
+  readonly speech: Speech;
 }

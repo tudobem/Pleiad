@@ -14,6 +14,7 @@ import {
   TAB_NOTICE_KEY,
 } from './backup.ts';
 import type { Services } from './services.ts';
+import { silentSpeech } from '../core/speech/speech.ts';
 
 const NOW = Date.UTC(2026, 10, 26, 12);
 
@@ -35,6 +36,7 @@ function setup(opts: { standalone?: boolean; usage?: number } = {}) {
     onUpdateReady: () => () => undefined,
     applyUpdate: () => undefined,
     applyTheme: () => undefined,
+    speech: silentSpeech,
   };
   const services: Services = {
     storage,

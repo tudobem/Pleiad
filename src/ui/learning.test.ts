@@ -32,6 +32,7 @@ import {
   startSubjectSession,
 } from './learning.ts';
 import type { Services } from './services.ts';
+import { silentSpeech } from '../core/speech/speech.ts';
 
 const NOW = Date.UTC(2026, 10, 26, 12);
 const live: Question = mcq({ id: 'live-1', status: 'verified', verified_on: '2026-02-01' });
@@ -61,6 +62,7 @@ function setup(now = NOW) {
       onUpdateReady: () => () => undefined,
       applyUpdate: () => undefined,
       applyTheme: () => undefined,
+      speech: silentSpeech,
     },
   };
   return { storage, services };

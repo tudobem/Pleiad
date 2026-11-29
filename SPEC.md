@@ -384,7 +384,7 @@ Principle: a little interaction and polish, never pressure. Everything can be tu
 - **iPhone (portrait):** bottom tab bar; answer controls in the bottom third; tap targets >= 44 pt; no gestures required; safe-area aware.
 - **iPad (landscape-first):** sidebar navigation; in a session a two-pane layout (question and answers on the left, explanation, source and related on the right, which stays visible after answering); Stats and Library use the width (for example a subject list beside its detail). Portrait iPad falls back to the phone layout with larger sizes. Hardware keyboard shortcuts (1 to 5 select option, Space reveal/next, 1 to 4 rating).
 - **Accessibility:** VoiceOver labels, no information by color alone (icons and labels accompany gold/coral), Dynamic Type respected, reduced-motion support, AA contrast on the dark theme.
-- **Read-aloud audio:** later milestone, on-device Web Speech, English only.
+- **Read-aloud audio (M17):** on-device Web Speech, English only. A speaker button in sessions reads the question and options, and after answering the result, the right answer and the Why text (sources are not read); an optional setting reads each new question automatically; key R reads or stops. Only voices the device marks as local are used, so no text leaves the device; without one, read-aloud is hidden. Never logged, never affects scheduling.
 
 ---
 

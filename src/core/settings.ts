@@ -1,6 +1,7 @@
 import { RETENTION_DEFAULT } from './scheduler/scheduler.ts';
 import { clampRetention } from './scheduler/fsrsScheduler.ts';
 import { TIERS, type Tier } from './content/types.ts';
+import { SPEECH_RATE_IDS, type SpeechRate } from './speech/speech.ts';
 import { DEFAULT_DRILL_SIZE, DRILL_SIZES, type DrillSize } from './session/drill.ts';
 
 /** Learning settings (SPEC 7). Stored in the `settings` store; UI comes later. */
@@ -35,6 +36,14 @@ export interface Settings {
   readonly placements: Readonly<Record<string, Tier>>;
   /** Colour theme (M16): dark (default), light, or following the device. Display only. */
   readonly theme: Theme;
+  /** Read-aloud (M17): show the speaker button in sessions. Display only. */
+  readonly speechButton: boolean;
+  /** Read each new question aloud automatically. */
+  readonly speechAuto: boolean;
+  /** Chosen on-device voice ID; unset uses the device default English voice. */
+  readonly speechVoice?: string;
+  /** Speaking rate: slower, normal or faster. */
+  readonly speechRate: SpeechRate;
 }
 
 /** Storage key of the settings record (store `settings`). */
@@ -55,6 +64,9 @@ export const DEFAULT_SETTINGS: Settings = {
   drillSize: DEFAULT_DRILL_SIZE,
   placements: {},
   theme: 'dark',
+  speechButton: true,
+  speechAuto: false,
+  speechRate: 'normal',
 };
 
 export const DAILY_GOAL_MIN = 5;
@@ -98,6 +110,13 @@ export function normalizeSettings(stored: Partial<Settings> | undefined): Settin
     theme: (THEMES as readonly unknown[]).includes(s.theme)
       ? (s.theme as Theme)
       : DEFAULT_SETTINGS.theme,
+    speechButton:
+      typeof s.speechButton === 'boolean' ? s.speechButton : DEFAULT_SETTINGS.speechButton,
+    speechAuto: typeof s.speechAuto === 'boolean' ? s.speechAuto : DEFAULT_SETTINGS.speechAuto,
+    speechRate: (SPEECH_RATE_IDS as readonly unknown[]).includes(s.speechRate)
+      ? (s.speechRate as SpeechRate)
+      : DEFAULT_SETTINGS.speechRate,
+    ...(typeof s.speechVoice === 'string' && s.speechVoice ? { speechVoice: s.speechVoice } : {}),
     ...(Array.isArray(s.activePacks)
       ? {
           activePacks: [
