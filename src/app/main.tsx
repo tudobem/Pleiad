@@ -3,6 +3,7 @@ import '../ui/base.css';
 import { App } from '../ui/App.tsx';
 import { ServicesContext, type Services } from '../ui/services.ts';
 import { memoryStorage } from '../core/memoryStorage.ts';
+import { normalizeSettings, SETTINGS_KEY, type Settings } from '../core/settings.ts';
 import type { StorageAdapter } from '../core/storage.ts';
 import { systemClock } from '../platform/clock/systemClock.ts';
 import { fetchContentSource } from '../platform/content/fetchContent.ts';
@@ -40,6 +41,14 @@ async function main(): Promise<void> {
     device: { ...browserDevice, ...registerServiceWorker() },
   };
   requestPersistentStorage();
+  // Show the saved theme (M16); index.html already set it from the local copy.
+  try {
+    services.device.applyTheme(
+      normalizeSettings(await storage.get<Partial<Settings>>('settings', SETTINGS_KEY)).theme,
+    );
+  } catch {
+    // Keep the theme index.html applied.
+  }
 
   render(
     <ServicesContext.Provider value={services}>

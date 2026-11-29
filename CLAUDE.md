@@ -20,7 +20,7 @@ Pleiad: a personal spaced-repetition learning app (PWA first, native wrapper lat
 ## Conventions
 - TypeScript strict; no `any` without a comment. Small modules, tests next to code.
 - UI strings in one resource file, not inline. Colors and spacing only via tokens in `src/ui/tokens.css`.
-- Dark theme only for now. No emoji in the UI. Respect reduced motion.
+- Dark theme by default, light theme via `data-theme` (M16): every colour needs a value in both token sets, and `src/ui/contrast.test.ts` must pass. No emoji in the UI. Respect reduced motion.
 - Dependencies: ask before adding one; check license and maintenance; prefer small.
 
 ## Never

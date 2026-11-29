@@ -1,6 +1,12 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { RestoreMode } from '../../core/backup/restore.ts';
-import { DAILY_GOAL_MAX, DAILY_GOAL_MIN, type Settings } from '../../core/settings.ts';
+import {
+  DAILY_GOAL_MAX,
+  DAILY_GOAL_MIN,
+  THEMES,
+  type Settings,
+  type Theme,
+} from '../../core/settings.ts';
 import { loadSettings, saveSettings, setOnboarded } from '../learning.ts';
 import { PACE_NAMES, PACES, paceOf } from '../../core/onboarding/pace.ts';
 import { Chip } from '../components/library/Chip.tsx';
@@ -31,6 +37,7 @@ export function SettingsScreen() {
       <UpdateNotice />
       <GoalSection />
       <AnsweringSection />
+      <AppearanceSection />
       <BackupSection />
       <ContentSection />
       <WelcomeAgain />
@@ -140,6 +147,41 @@ function AnsweringSection() {
           <span class="switch__thumb" />
         </span>
       </button>
+    </section>
+  );
+}
+
+const THEME_LABELS: Readonly<Record<Theme, StringId>> = {
+  dark: 'appearance.dark',
+  light: 'appearance.light',
+  system: 'appearance.system',
+};
+
+/** Colour theme (M16): display only, never part of learning. */
+function AppearanceSection() {
+  const services = useServices();
+  const [settings, setSettings] = useState<Settings | undefined>(undefined);
+  useEffect(() => {
+    void loadSettings(services).then(setSettings);
+  }, [services]);
+  if (!settings) return null;
+  const choose = async (theme: Theme) => {
+    services.device.applyTheme(theme);
+    setSettings(await saveSettings(services, { theme }));
+  };
+  return (
+    <section class="settings__section" aria-labelledby="appearance-title">
+      <h2 class="shelf__title" id="appearance-title">
+        {t('appearance.title')}
+      </h2>
+      <div class="chips" role="group" aria-label={t('appearance.label')}>
+        {THEMES.map((theme) => (
+          <Chip key={theme} pressed={settings.theme === theme} onClick={() => void choose(theme)}>
+            {t(THEME_LABELS[theme])}
+          </Chip>
+        ))}
+      </div>
+      <p class="screen__muted">{t('appearance.hint')}</p>
     </section>
   );
 }

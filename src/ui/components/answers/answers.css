@@ -29,7 +29,7 @@
 
 .mark--wrong {
   border: 1px solid var(--coral);
-  color: var(--coral);
+  color: var(--coral-ink);
 }
 
 /* Short */

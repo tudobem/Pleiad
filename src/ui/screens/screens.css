@@ -11,7 +11,7 @@
 
 .screen__overline {
   margin: 0;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-size: var(--text-overline);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-overline);
@@ -684,7 +684,7 @@
 .badge--earned {
   border-color: var(--gold);
   background: var(--gold-tint);
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 
 .badge__name {
@@ -865,7 +865,7 @@
 
 .related__concept[aria-expanded='true'] {
   border-color: var(--gold);
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 
 .related__concept:disabled {
@@ -902,7 +902,7 @@
 
 .related__added {
   margin: 0;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-size: var(--text-small);
 }
 

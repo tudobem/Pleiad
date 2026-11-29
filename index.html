@@ -19,6 +19,21 @@
         background: #0b1020;
       }
     </style>
+    <script>
+      // Apply the saved light theme before the app loads (M16), so it never flashes dark.
+      (function () {
+        try {
+          var theme = localStorage.getItem('pleiad.theme');
+          if (theme !== 'light' && theme !== 'system') return;
+          document.documentElement.dataset.theme = theme;
+          if (theme === 'light' || matchMedia('(prefers-color-scheme: light)').matches) {
+            document.documentElement.style.background = '#f7f2e7';
+          }
+        } catch (e) {
+          // Storage blocked: start dark.
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="app"></div>
