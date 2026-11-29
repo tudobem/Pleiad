@@ -86,3 +86,12 @@ describe('placements setting', () => {
     expect(normalizeSettings(undefined).placements).toEqual({});
   });
 });
+
+describe('theme (M16)', () => {
+  it('defaults to dark and keeps only known themes', () => {
+    expect(normalizeSettings(undefined).theme).toBe('dark');
+    expect(normalizeSettings({ theme: 'light' }).theme).toBe('light');
+    expect(normalizeSettings({ theme: 'system' }).theme).toBe('system');
+    expect(normalizeSettings({ theme: 'sepia' as never }).theme).toBe('dark');
+  });
+});

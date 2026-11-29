@@ -5,6 +5,8 @@ export type SaveResult = 'shared' | 'downloaded' | 'cancelled';
  * Browser facts and actions the UI needs. Core declares the interface;
  * platform implements it (SPEC 3.2).
  */
+import type { Theme } from './settings.ts';
+
 export interface Device {
   /** Share sheet where it accepts files (iOS: Save to Files), else a download. */
   saveFile(name: string, text: string): Promise<SaveResult>;
@@ -24,4 +26,9 @@ export interface Device {
   onUpdateReady(listener: () => void): () => void;
   /** Activate the waiting version and reload (SPEC 18: never mid-session). */
   applyUpdate(): void;
+  /**
+   * Show the colour theme (M16) and remember it outside the database, so the
+   * next start paints the right background before the app loads.
+   */
+  applyTheme(theme: Theme): void;
 }

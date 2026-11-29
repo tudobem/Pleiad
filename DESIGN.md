@@ -32,6 +32,10 @@ Implement as CSS custom properties in one file (`src/ui/tokens.css`). Components
 | `--border` | `rgba(255,255,255,0.12)` | Card and divider borders |
 | `--gold-tint` | `rgba(242,200,121,0.14)` | Correct / selected option fill |
 | `--coral-tint` | `rgba(255,138,122,0.12)` | Wrong option fill |
+| `--gold-ink` | `#F2C879` | Gold used as text (overlines, CORRECT tag, active tab) |
+| `--coral-ink` | `#FF8A7A` | Coral used as text (YOURS tag, wrong mark) |
+
+**Light theme (M16, "warm paper").** Same token names under `:root[data-theme='light']` (and for Match device under `prefers-color-scheme: light`): `--bg #F7F2E7`, `--text #1B2240`, `--text-muted #464E6E`, `--text-dim #5C6383`, `--gold #B3801A` with `--on-gold #10152B`, `--gold-text`/`--gold-ink #6E4B00`, `--coral #D9604F`, `--coral-text`/`--coral-ink #962A1F`, `--link #2C3C9A`, `--track #DDD4C1`, surfaces and borders as navy at 5% and 16%. All in `src/ui/tokens.css`; `src/ui/contrast.test.ts` checks both sets (text 4.5:1, gold and coral graphics 3:1).
 
 Rules: gold means "go" and "correct"; coral means "needs attention", never an alarm. Never rely on color alone: pair with an icon (check, cross) and a label (CORRECT, YOURS).
 

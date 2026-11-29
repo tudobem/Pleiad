@@ -39,7 +39,7 @@ Core promise: the app remembers what I struggle with, resurfaces it at the right
 - In-app LLM calls or LLM grading. Content is generated offline (section 16).
 - Long typed answers.
 - Cloud sync (the data model is sync-ready; the feature is a later native-track milestone).
-- Light theme (planned, later milestone).
+- Light theme (done in M16).
 - Non-English UI or content (schema is i18n-ready).
 
 ### Audience
@@ -380,7 +380,7 @@ Principle: a little interaction and polish, never pressure. Everything can be tu
 
 ## 17. User experience (summary; details in DESIGN.md)
 
-- **Look:** dark-only "night sky" theme in v1, with a luminous gold accent, quiet and elegant. A light theme is a later milestone (PLAN.md M16); design tokens must make it possible without touching components.
+- **Look:** dark "night sky" theme by default, with a luminous gold accent, quiet and elegant. A light "warm paper" theme (M16) is a second token set, chosen in Settings > Appearance (Dark, Light, Match device).
 - **iPhone (portrait):** bottom tab bar; answer controls in the bottom third; tap targets >= 44 pt; no gestures required; safe-area aware.
 - **iPad (landscape-first):** sidebar navigation; in a session a two-pane layout (question and answers on the left, explanation, source and related on the right, which stays visible after answering); Stats and Library use the width (for example a subject list beside its detail). Portrait iPad falls back to the phone layout with larger sizes. Hardware keyboard shortcuts (1 to 5 select option, Space reveal/next, 1 to 4 rating).
 - **Accessibility:** VoiceOver labels, no information by color alone (icons and labels accompany gold/coral), Dynamic Type respected, reduced-motion support, AA contrast on the dark theme.

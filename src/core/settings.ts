@@ -33,7 +33,15 @@ export interface Settings {
    * quiz opened. Tiers up to it are unlocked in that pack.
    */
   readonly placements: Readonly<Record<string, Tier>>;
+  /** Colour theme (M16): dark (default), light, or following the device. Display only. */
+  readonly theme: Theme;
 }
+
+/** Storage key of the settings record (store `settings`). */
+export const SETTINGS_KEY = 'learning';
+
+export const THEMES = ['dark', 'light', 'system'] as const;
+export type Theme = (typeof THEMES)[number];
 
 export const DEFAULT_SETTINGS: Settings = {
   newPerDay: 10,
@@ -46,6 +54,7 @@ export const DEFAULT_SETTINGS: Settings = {
   confidencePrompts: true,
   drillSize: DEFAULT_DRILL_SIZE,
   placements: {},
+  theme: 'dark',
 };
 
 export const DAILY_GOAL_MIN = 5;
@@ -86,6 +95,9 @@ export function normalizeSettings(stored: Partial<Settings> | undefined): Settin
         (entry): entry is [string, Tier] => (TIERS as readonly unknown[]).includes(entry[1]),
       ),
     ),
+    theme: (THEMES as readonly unknown[]).includes(s.theme)
+      ? (s.theme as Theme)
+      : DEFAULT_SETTINGS.theme,
     ...(Array.isArray(s.activePacks)
       ? {
           activePacks: [

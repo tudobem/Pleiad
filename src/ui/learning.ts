@@ -41,6 +41,7 @@ import { slowThresholds, type SlowThresholds } from '../core/session/slow.ts';
 import {
   normalizeSettings,
   resolveActivePacks,
+  SETTINGS_KEY,
   type Settings,
   withPacksActive,
 } from '../core/settings.ts';
@@ -52,7 +53,6 @@ import { activeFiles, loadIndex, loadQuestions } from './useContent.ts';
 /** Size of a "Practice anyway" session (extra practice, SPEC 7.6). */
 export const PRACTICE_SIZE = 10;
 const SESSION_KEY = 'activeSession';
-const SETTINGS_KEY = 'learning';
 
 /** What content the profile is working with (SPEC 5.3). */
 export interface ContentState {

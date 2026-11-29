@@ -34,6 +34,7 @@ function setup(opts: { standalone?: boolean; usage?: number } = {}) {
     reload: () => undefined,
     onUpdateReady: () => () => undefined,
     applyUpdate: () => undefined,
+    applyTheme: () => undefined,
   };
   const services: Services = {
     storage,

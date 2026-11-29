@@ -1,7 +1,8 @@
 /*
- * Pleiad design tokens (DESIGN.md section 2). Dark "night sky" theme.
- * Components never use raw color values; a light theme (M16) only needs a
- * second set of these custom properties.
+ * Pleiad design tokens (DESIGN.md section 2). Dark "night sky" theme on
+ * :root; the light "warm paper" theme (M16) overrides only the colors, chosen
+ * by data-theme on <html> (Settings > Appearance). Components never use raw
+ * color values. src/ui/contrast.test.ts checks both sets against WCAG AA.
  */
 :root {
   color-scheme: dark;
@@ -18,6 +19,9 @@
   --on-gold: #1a1530;
   --coral: #ff8a7a;
   --coral-text: #ffc9c0;
+  /* Gold and coral used as text on the page (in dark, the same as the fills). */
+  --gold-ink: #f2c879;
+  --coral-ink: #ff8a7a;
   --track: #2a3566;
   --link: #c3cbff;
   --surface: rgba(255, 255, 255, 0.06);
@@ -74,6 +78,67 @@
   --duration-slow: 250ms;
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   --twinkle-duration: 6s;
+}
+
+/* Light "warm paper" theme (M16). The same block twice: chosen, or following the device. */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f7f2e7;
+  --bg-glow-a: #efe2c9;
+  --bg-glow-b: #e6e0ef;
+  --text: #1b2240;
+  --text-muted: #464e6e;
+  --text-dim: #5c6383;
+  --gold: #b3801a;
+  --gold-text: #6e4b00;
+  --on-gold: #10152b;
+  --coral: #d9604f;
+  --coral-text: #962a1f;
+  --gold-ink: #6e4b00;
+  --coral-ink: #962a1f;
+  --track: #ddd4c1;
+  --link: #2c3c9a;
+  --surface: rgba(27, 34, 64, 0.05);
+  --border: rgba(27, 34, 64, 0.16);
+  --gold-tint: rgba(179, 128, 26, 0.14);
+  --coral-tint: rgba(217, 96, 79, 0.12);
+  --heat-0: rgba(27, 34, 64, 0.07);
+  --heat-1: rgba(179, 128, 26, 0.25);
+  --heat-2: rgba(179, 128, 26, 0.45);
+  --heat-3: rgba(179, 128, 26, 0.7);
+  --heat-4: #b3801a;
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme='system'] {
+    color-scheme: light;
+
+    --bg: #f7f2e7;
+    --bg-glow-a: #efe2c9;
+    --bg-glow-b: #e6e0ef;
+    --text: #1b2240;
+    --text-muted: #464e6e;
+    --text-dim: #5c6383;
+    --gold: #b3801a;
+    --gold-text: #6e4b00;
+    --on-gold: #10152b;
+    --coral: #d9604f;
+    --coral-text: #962a1f;
+    --gold-ink: #6e4b00;
+    --coral-ink: #962a1f;
+    --track: #ddd4c1;
+    --link: #2c3c9a;
+    --surface: rgba(27, 34, 64, 0.05);
+    --border: rgba(27, 34, 64, 0.16);
+    --gold-tint: rgba(179, 128, 26, 0.14);
+    --coral-tint: rgba(217, 96, 79, 0.12);
+    --heat-0: rgba(27, 34, 64, 0.07);
+    --heat-1: rgba(179, 128, 26, 0.25);
+    --heat-2: rgba(179, 128, 26, 0.45);
+    --heat-3: rgba(179, 128, 26, 0.7);
+    --heat-4: #b3801a;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

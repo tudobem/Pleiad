@@ -137,7 +137,7 @@ a.button {
 .option--correct .option__letter,
 .option--correct .option__tag {
   border-color: var(--gold);
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 
 .option--wrong {
@@ -149,7 +149,7 @@ a.button {
 .option--wrong .option__letter,
 .option--wrong .option__tag {
   border-color: var(--coral);
-  color: var(--coral);
+  color: var(--coral-ink);
 }
 
 .option--dimmed {
@@ -208,7 +208,7 @@ a.button {
 }
 
 .tabbar__item--active {
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 
 .math--pending {

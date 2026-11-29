@@ -60,6 +60,7 @@ function setup(now = NOW) {
       reload: () => undefined,
       onUpdateReady: () => () => undefined,
       applyUpdate: () => undefined,
+      applyTheme: () => undefined,
     },
   };
   return { storage, services };
