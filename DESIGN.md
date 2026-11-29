@@ -79,7 +79,7 @@ Each screen is described by purpose, content and key behavior. All numbers in mo
 - States: nothing due ("You're done for today", with an optional "Practice anyway" secondary action); first run (empty constellation with "Pick your first subject").
 
 ### 4.2 Session (question)
-- Top bar: close (X, 44 px), thin gold progress bar, "7 / 12".
+- Top bar: close (X, 44 px), thin gold progress bar, "7 / 12", and a 44 px speaker button when read-aloud is available (M17; a stop square on a gold tint while reading).
 - Question text in large readable type; math via KaTeX.
 - Options: A to D buttons, one per row, min 46 px; selected = gold border and tint.
 - Confidence chips (Guess, Fairly sure, Certain) above the answer area when enabled; remembered selection between questions.
@@ -117,7 +117,7 @@ Welcome, pick interests (tree chips), pick pace (three presets), install instruc
 Full-screen pan and zoom map: subjects as constellations, topics as stars, lines for prerequisites, brightness for retention. Tapping a star opens the topic.
 
 ### 4.10 Settings
-Daily goal, new items per day, desired retention, tier mix and unlock, confidence prompts on/off, gamification on/off, reduced motion override, export/import, about.
+Daily goal, new items per day, desired retention, tier mix and unlock, confidence prompts on/off, gamification on/off, appearance, read aloud (show button, read automatically, voice, speed Slower/Normal/Faster, Test voice; only a short note when the device has no on-device English voice), reduced motion override, export/import, about.
 
 ## 5. Components to build once and reuse
 Button (primary, secondary, text), OptionButton (default, selected, correct, wrong, dimmed), ProgressBar, ProgressRing, Chip, Card, ShelfRow, TreeRow (collapsed/expanded), StatBar, Heatmap, StarField (SVG), TopBar, TabBar, Sidebar, Sheet. Each has a story or test page for visual review at phone and iPad-landscape sizes.

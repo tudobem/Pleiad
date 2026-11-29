@@ -119,6 +119,25 @@
   cursor: pointer;
 }
 
+.session__speak {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  margin-right: calc(-1 * var(--space-2));
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.session__speak--on {
+  background: var(--gold-tint);
+  color: var(--gold-ink);
+}
+
 .session__count {
   min-width: 3.5em;
   color: var(--text-muted);

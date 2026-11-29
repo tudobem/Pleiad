@@ -8,6 +8,8 @@ import {
   type Theme,
 } from '../../core/settings.ts';
 import { loadSettings, saveSettings, setOnboarded } from '../learning.ts';
+import { SPEECH_RATE_IDS } from '../../core/speech/speech.ts';
+import { useSpeech } from '../useSpeech.ts';
 import { PACE_NAMES, PACES, paceOf } from '../../core/onboarding/pace.ts';
 import { Chip } from '../components/library/Chip.tsx';
 import { href, navigate } from '../router.ts';
@@ -38,6 +40,7 @@ export function SettingsScreen() {
       <GoalSection />
       <AnsweringSection />
       <AppearanceSection />
+      <ReadAloudSection />
       <BackupSection />
       <ContentSection />
       <WelcomeAgain />
@@ -183,6 +186,124 @@ function AppearanceSection() {
       </div>
       <p class="screen__muted">{t('appearance.hint')}</p>
     </section>
+  );
+}
+
+/** Read-aloud (M17): on-device English voices only; display only, never learning. */
+function ReadAloudSection() {
+  const services = useServices();
+  const [settings, setSettings] = useState<Settings | undefined>(undefined);
+  useEffect(() => {
+    void loadSettings(services).then(setSettings);
+  }, [services]);
+  if (!settings) return null;
+  return <ReadAloudControls settings={settings} onChange={setSettings} />;
+}
+
+function ReadAloudControls({
+  settings,
+  onChange,
+}: {
+  settings: Settings;
+  onChange: (s: Settings) => void;
+}) {
+  const services = useServices();
+  const speech = useSpeech(settings);
+  const save = async (patch: Partial<Settings>) => {
+    speech.stop();
+    onChange(await saveSettings(services, patch));
+  };
+  const voice = speech.voices.some((v) => v.id === settings.speechVoice)
+    ? (settings.speechVoice ?? '')
+    : '';
+  return (
+    <section class="settings__section" aria-labelledby="speech-title">
+      <h2 class="shelf__title" id="speech-title">
+        {t('speech.title')}
+      </h2>
+      {!speech.available ? (
+        <p class="screen__muted">{t('speech.none')}</p>
+      ) : (
+        <>
+          <SettingSwitch
+            on={settings.speechButton}
+            label={t('speech.button')}
+            hint={t('speech.buttonHint')}
+            onToggle={() => void save({ speechButton: !settings.speechButton })}
+          />
+          <SettingSwitch
+            on={settings.speechAuto}
+            label={t('speech.auto')}
+            hint={t('speech.autoHint')}
+            onToggle={() => void save({ speechAuto: !settings.speechAuto })}
+          />
+          <label class="practice__field">
+            <span class="practice__label">{t('speech.voice')}</span>
+            <select
+              class="practice__select"
+              value={voice}
+              onChange={(e) =>
+                void save({ speechVoice: (e.currentTarget as HTMLSelectElement).value })
+              }
+            >
+              <option value="">{t('speech.voiceDefault')}</option>
+              {speech.voices.map((v) => (
+                <option key={v.id} value={v.id}>
+                  {v.name} ({v.lang})
+                </option>
+              ))}
+            </select>
+          </label>
+          <p class="practice__label" id="speech-rate">
+            {t('speech.rate')}
+          </p>
+          <div class="chips" role="group" aria-labelledby="speech-rate">
+            {SPEECH_RATE_IDS.map((rate) => (
+              <Chip
+                key={rate}
+                pressed={settings.speechRate === rate}
+                onClick={() => void save({ speechRate: rate })}
+              >
+                {t(`speech.rate.${rate}`)}
+              </Chip>
+            ))}
+          </div>
+          <div>
+            <Button
+              variant="secondary"
+              onClick={() => (speech.speaking ? speech.stop() : speech.speak([t('speech.sample')]))}
+            >
+              {speech.speaking ? t('speech.stop') : t('speech.test')}
+            </Button>
+          </div>
+          <p class="screen__muted">{t('speech.onDevice')}</p>
+        </>
+      )}
+    </section>
+  );
+}
+
+function SettingSwitch({
+  on,
+  label,
+  hint,
+  onToggle,
+}: {
+  on: boolean;
+  label: string;
+  hint: string;
+  onToggle: () => void;
+}) {
+  return (
+    <button type="button" class="switch" role="switch" aria-checked={on} onClick={onToggle}>
+      <span class="switch__text">
+        <span class="switch__label">{label}</span>
+        <span class="switch__hint">{hint}</span>
+      </span>
+      <span class="switch__track" aria-hidden="true">
+        <span class="switch__thumb" />
+      </span>
+    </button>
   );
 }
 

@@ -541,6 +541,32 @@ export const strings = {
   'session.doneXp': '+{xp} XP',
   'session.doneBody': 'Each answer is saved. Come back any time.',
   'session.backToToday': 'Back to Today',
+
+  'speech.read': 'Read aloud',
+  'speech.stop': 'Stop reading',
+  'speech.blank': 'blank',
+  'speech.or': 'or',
+  'speech.option': '{letter}: {text}',
+  'speech.list': '{label}: {items}',
+  'speech.rightAnswer': 'The answer is:',
+  'speech.answerIs': 'Answer:',
+  'speech.keys': ' · R read aloud',
+  'speech.title': 'Read aloud',
+  'speech.button': 'Show the read-aloud button',
+  'speech.buttonHint': 'A speaker button in sessions reads the question, then the answer and why.',
+  'speech.auto': 'Read each question automatically',
+  'speech.autoHint': 'Reads each question as it appears. Tap the speaker or press R to stop.',
+  'speech.voice': 'Voice',
+  'speech.voiceDefault': 'Device default',
+  'speech.rate': 'Speed',
+  'speech.rate.slower': 'Slower',
+  'speech.rate.normal': 'Normal',
+  'speech.rate.faster': 'Faster',
+  'speech.test': 'Test voice',
+  'speech.sample': 'This is how Pleiad will read your questions.',
+  'speech.none':
+    'This device has no on-device English voice, so read-aloud is off. Pleiad never uses online voices, so nothing you study leaves the device.',
+  'speech.onDevice': 'Only on-device English voices are used; nothing leaves the device.',
 } as const;
 
 export type StringId = keyof typeof strings;

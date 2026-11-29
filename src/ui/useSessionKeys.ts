@@ -15,7 +15,12 @@ function ownedByTarget(event: KeyboardEvent): boolean {
 
 /** Hardware keyboard shortcuts in a session (SPEC 17). */
 export function useSessionKeys(
-  session: SessionController & { readonly asksConfidence: boolean },
+  session: SessionController & {
+    readonly asksConfidence: boolean;
+    /** Read-aloud is shown (M17): R reads the screen or stops. */
+    readonly canSpeak?: boolean;
+    readonly onSpeak?: () => void;
+  },
 ): void {
   const ref = useRef(session);
   ref.current = session;
@@ -43,6 +48,7 @@ export function useSessionKeys(
         canCheck: s.canCheck,
         busy: s.busy,
         asksConfidence: s.asksConfidence,
+        canSpeak: !!s.canSpeak,
       });
       if (!command) return;
       event.preventDefault();
@@ -69,6 +75,9 @@ export function useSessionKeys(
           break;
         case 'confidence':
           s.setConfidence(command.confidence);
+          break;
+        case 'speak':
+          s.onSpeak?.();
           break;
       }
     };
