@@ -4,6 +4,11 @@ import { Card } from '../components/Card.tsx';
 import { StorageNotice } from '../components/Notice.tsx';
 import { UpdateNotice } from '../components/UpdateNotice.tsx';
 import { ProgressRing } from '../components/ProgressRing.tsx';
+import { ConceptOfTheDay } from '../components/ConceptOfTheDay.tsx';
+import { HeroSky } from '../components/map/HeroSky.tsx';
+import '../components/map/map.css';
+import { currentSubject } from '../../core/map/stars.ts';
+import { useSky } from '../sky.ts';
 import { useRewards } from '../rewards.ts';
 import {
   closeSession,
@@ -77,19 +82,18 @@ export function TodayScreen() {
     <main class="screen today">
       <p class="screen__overline">{t('today.overline')}</p>
       <h1 class="screen__title">{t('today.title')}</h1>
-      {learning.status === 'ready' && learning.value.data.settings.rewards ? (
-        <GoalSky data={learning.value.data} />
-      ) : (
-        <Sky lit={1} />
-      )}
+      {learning.status === 'ready' ? <TodaySky data={learning.value.data} /> : <Sky />}
       <UpdateNotice />
       {learning.status === 'ready' ? <StorageNotice data={learning.value.data} /> : null}
       {body}
+      {learning.status === 'ready' && learning.value.data.questions.size > 0 ? (
+        <ConceptOfTheDay data={learning.value.data} />
+      ) : null}
     </main>
   );
 }
 
-/** Hero stars: the centre star first, then the others (DESIGN 4.1). */
+/** Placeholder sky while loading or before any subject is chosen. */
 const STARS = [
   { cx: 120, cy: 56, r: 4 },
   { cx: 40, cy: 70, r: 2 },
@@ -98,45 +102,51 @@ const STARS = [
   { cx: 196, cy: 40, r: 1.4 },
 ];
 
-/** The hero sky with the first `lit` stars lit. */
-function Sky({ lit }: { lit: number }) {
+function Sky() {
   return (
     <svg class="today__sky" viewBox="0 0 240 120" aria-hidden="true">
       {STARS.map((s, i) => (
-        <circle
-          key={i}
-          cx={s.cx}
-          cy={s.cy}
-          r={s.r}
-          class={`today__star${i < lit ? ' today__star--lit' : ''}`}
-        />
+        <circle key={i} cx={s.cx} cy={s.cy} r={s.r} class="today__star" />
       ))}
     </svg>
   );
 }
 
-/** Goal ring and streak above the sky; one star lights per fifth of the goal (SPEC 15). */
-function GoalSky({ data }: { data: LearningData }) {
-  const rewards = useRewards(data);
-  const { goal, streak } = rewards;
-  const lit = Math.floor(goal.ratio * STARS.length + 1e-9);
+/**
+ * Goal ring and streak (SPEC 15, rewards on), then the current subject's
+ * constellation (DESIGN 4.1): a star lights when its topic is started.
+ */
+function TodaySky({ data }: { data: LearningData }) {
+  const sky = useSky(data);
+  const subject = useMemo(
+    () => currentSubject(data.index, data.events, data.activePacks),
+    // events grows in place; its length marks a new answer.
+    [data.index, data.events, data.events.length, data.activePacks],
+  );
   return (
     <>
-      <div class="today__goal">
-        <ProgressRing
-          value={goal.ratio}
-          size={48}
-          label={t('today.goalLabel', { done: goal.done, goal: goal.goal })}
-        >
-          <span aria-hidden="true">{goal.done}</span>
-        </ProgressRing>
-        <span class="today__goal-text">
-          <span>{t('today.goal', { done: goal.done, goal: goal.goal })}</span>
-          <span class="today__goal-streak">{t('today.streak', { days: streak.current })}</span>
-        </span>
-      </div>
-      <Sky lit={lit} />
+      {data.settings.rewards ? <Goal data={data} /> : null}
+      {subject ? <HeroSky sky={sky} subjectId={subject} /> : <Sky />}
     </>
+  );
+}
+
+function Goal({ data }: { data: LearningData }) {
+  const { goal, streak } = useRewards(data);
+  return (
+    <div class="today__goal">
+      <ProgressRing
+        value={goal.ratio}
+        size={48}
+        label={t('today.goalLabel', { done: goal.done, goal: goal.goal })}
+      >
+        <span aria-hidden="true">{goal.done}</span>
+      </ProgressRing>
+      <span class="today__goal-text">
+        <span>{t('today.goal', { done: goal.done, goal: goal.goal })}</span>
+        <span class="today__goal-streak">{t('today.streak', { days: streak.current })}</span>
+      </span>
+    </div>
   );
 }
 

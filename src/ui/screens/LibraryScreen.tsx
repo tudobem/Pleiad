@@ -59,7 +59,13 @@ export function LibraryScreen() {
   }
   return (
     <main class="screen library">
-      <h1 class="screen__title">{t('library.title')}</h1>
+      <div class="library__head">
+        <h1 class="screen__title">{t('library.title')}</h1>
+        <a class="library__map" href={href('map')}>
+          <Icon name="map" size={20} />
+          {t('library.map')}
+        </a>
+      </div>
       {body}
     </main>
   );

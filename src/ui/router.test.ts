@@ -32,3 +32,14 @@ describe('parseLocation and href', () => {
     expect(href('today')).toBe('#/today');
   });
 });
+
+describe('map route (M15b)', () => {
+  it('parses the map, optionally centred on a subject', () => {
+    expect(parseLocation('#/map')).toEqual({ name: 'map' });
+    expect(parseLocation('#/map/philosophy-of-mind')).toEqual({
+      name: 'map',
+      id: 'philosophy-of-mind',
+    });
+    expect(href('map', 'philosophy-of-mind')).toBe('#/map/philosophy-of-mind');
+  });
+});
